@@ -1,3 +1,18 @@
-Waktu (UTC): 2026-12-27T12:08:08.743Z
+Waktu (UTC): 2026-12-27T12:53:44.630Z
 Peran: notary dan Bank A di node1, Bank B di node2, node3 tidak terlibat
-GAGAL: deploy gagal ""
+Kontrak token: 0xf767256e9230eea0f1abc7e2dccb1de3af90e975
+Mint 1000003 ke Bank A, tx: 0xf19787b5f33da311d8e22cdbc0ee52ee7b5c371d16c985feb82b0beebdb169c4
+Transfer 424217 Bank A -> Bank B, id: 0aeaf966-b2ba-4a24-a109-26791529517c tx: 0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10
+Alamat Bank A: "0x255a8a2132ba44353b81c0b1121fc45d06a225e8" | Bank B: "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0"
+
+--- Yang bisa dibaca tiap node tentang transfer ini
+node1: receipt=ada, domainReceipt=ada, jumlahState=7, nilaiTransferTerbaca=YA
+node2: receipt=ada, domainReceipt=ada, jumlahState=3, nilaiTransferTerbaca=YA
+node3: receipt=ada, domainReceipt=tidak ada, jumlahState=0, nilaiTransferTerbaca=tidak
+
+--- Yang tercatat di chain Besu
+from: 0x2e8222e4a264c901864f6b829d65dc0ff393ecb9 | to: 0xf767256e9230eea0f1abc7e2dccb1de3af90e975
+panjang input (byte): 644 | jumlah log: 1
+nilai transfer ada di input/log: tidak
+alamat bankA ada di from/to/input/log: tidak
+alamat bankB ada di from/to/input/log: tidak

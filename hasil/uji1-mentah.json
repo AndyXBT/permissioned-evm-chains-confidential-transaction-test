@@ -1,0 +1,786 @@
+{
+  "nodes": {
+    "node1": {
+      "receipt": {
+        "id": "0aeaf966-b2ba-4a24-a109-26791529517c",
+        "sequence": 42,
+        "domain": "noto",
+        "success": true,
+        "transactionHash": "0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10",
+        "blockNumber": 171,
+        "transactionIndex": 0,
+        "source": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+        "states": {
+          "spent": [
+            {
+              "id": "0x958cc55fd00296cd3af0e78323fb72acdcb20119cf3ccdb7f34a6e9a2cdd5e62",
+              "created": "2026-12-27T12:53:46.629307155Z",
+              "domain": "noto",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "amount": "1000003",
+                "owner": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                "salt": "0x6f689d73a20e61bbb89a7fc2910b9d2c1c7c7da1799f28e2425a6204c49e434f"
+              }
+            }
+          ],
+          "confirmed": [
+            {
+              "id": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a",
+              "created": "2026-12-27T12:53:47.736929872Z",
+              "domain": "noto",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "amount": "424217",
+                "owner": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+                "salt": "0x28b89638ce28ce40a0bb17f2d6434bf31e434503a456b2c5fd66d25cbca6e937"
+              }
+            },
+            {
+              "id": "0xdb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b6629862",
+              "created": "2026-12-27T12:53:47.736979364Z",
+              "domain": "noto",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "amount": "575786",
+                "owner": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                "salt": "0x955df8b2752081d69fe044cbe82d74234ab7706c5baecdad8d57357a474bfdb2"
+              }
+            }
+          ],
+          "info": [
+            {
+              "id": "0x97c53030a90a1afb3a11cf1607ecf5f8132a92ffc12ea057857f28b2c7c7d8a8",
+              "created": "2026-12-27T12:53:47.737175941Z",
+              "domain": "noto",
+              "schema": "0x6f0923c2fe39e0d9e0486cbf5483df4c8b9f724a4969e9a8c23d76cb5782729e",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "salt": "0xac53ece8d23660309224bfa9d1f307425d2b090deacef8c7d05fbd5c345ebf54",
+                "states": [
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                      "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0"
+                    ],
+                    "state": "0x4a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda"
+                  },
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                      "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0"
+                    ],
+                    "state": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a"
+                  },
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8"
+                    ],
+                    "state": "0xdb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b6629862"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "0x4a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda",
+              "created": "2026-12-27T12:53:47.737231013Z",
+              "domain": "noto",
+              "schema": "0x6aff8162370b8f8834bfcc9ace55e31130783fcebe647299b785ebd7cc19a258",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "data": "0x",
+                "from": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                "salt": "0x7db48651e916d5a6cf39a27930411f85baf4d0c0cf8e8d52828d9e18ad3b6dea",
+                "variant": "2"
+              }
+            }
+          ]
+        },
+        "domainReceipt": {
+          "states": {
+            "inputs": [
+              {
+                "id": "0x958cc55fd00296cd3af0e78323fb72acdcb20119cf3ccdb7f34a6e9a2cdd5e62",
+                "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+                "data": {
+                  "amount": "1000003",
+                  "owner": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                  "salt": "0x6f689d73a20e61bbb89a7fc2910b9d2c1c7c7da1799f28e2425a6204c49e434f"
+                }
+              }
+            ],
+            "outputs": [
+              {
+                "id": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a",
+                "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+                "data": {
+                  "amount": "424217",
+                  "owner": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+                  "salt": "0x28b89638ce28ce40a0bb17f2d6434bf31e434503a456b2c5fd66d25cbca6e937"
+                }
+              },
+              {
+                "id": "0xdb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b6629862",
+                "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+                "data": {
+                  "amount": "575786",
+                  "owner": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                  "salt": "0x955df8b2752081d69fe044cbe82d74234ab7706c5baecdad8d57357a474bfdb2"
+                }
+              }
+            ]
+          },
+          "transfers": [
+            {
+              "from": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+              "to": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+              "amount": "0x067919"
+            }
+          ],
+          "sender": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8"
+        },
+        "public": [
+          {
+            "localId": 41,
+            "to": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+            "data": "0xd0f0be9d0aeaf966b2ba4a24a10926791529517c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000001c00000000000000000000000000000000000000000000000000000000000000001958cc55fd00296cd3af0e78323fb72acdcb20119cf3ccdb7f34a6e9a2cdd5e6200000000000000000000000000000000000000000000000000000000000000025197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13adb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b66298620000000000000000000000000000000000000000000000000000000000000041d2d3f7b29089d130aae4b4b6fb23cfb730ab56a1ee49d7bb8fe4ac93990d553e5f8edaa8603c27c2da8ca2991ca7da4f09029515e574eb61959aa0b93f12b04401000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000084000200000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000297c53030a90a1afb3a11cf1607ecf5f8132a92ffc12ea057857f28b2c7c7d8a84a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda00000000000000000000000000000000000000000000000000000000",
+            "from": "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+            "nonce": "0x1",
+            "created": "2026-12-27T12:53:47.770081954Z",
+            "dispatcher": "node1",
+            "completedAt": "2026-12-27T12:53:48.720643738Z",
+            "transactionHash": "0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10",
+            "success": true,
+            "submissions": [
+              {
+                "time": "2026-12-27T12:53:47.782390153Z",
+                "transactionHash": "0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10",
+                "maxPriorityFeePerGas": "0x00",
+                "maxFeePerGas": "0x00"
+              }
+            ],
+            "activity": [
+              {
+                "time": "2026-12-27T12:53:48.729624636Z",
+                "message": "PD011931: PubTx[INFO] from=0x2e8222e4a264c901864f6b829d65dc0ff393ecb9 nonce=1 subStatus=Received action=StateTransition info={\"status\":\"confirm_received\"}"
+              },
+              {
+                "time": "2026-12-27T12:53:47.867243722Z",
+                "message": "PD011931: PubTx[INFO] from=0x2e8222e4a264c901864f6b829d65dc0ff393ecb9 nonce=1 subStatus=Received action=SubmitTransaction info={\"txHash\":\"0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10\"}"
+              },
+              {
+                "time": "2026-12-27T12:53:47.782490991Z",
+                "message": "PD011931: PubTx[INFO] from=0x2e8222e4a264c901864f6b829d65dc0ff393ecb9 nonce=1 subStatus=Received action=Sign info={\"hash\":\"0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10\"}"
+              },
+              {
+                "time": "2026-12-27T12:53:47.780258987Z",
+                "message": "PD011931: PubTx[INFO] from=0x2e8222e4a264c901864f6b829d65dc0ff393ecb9 nonce=1 subStatus=Received action=RetrieveGasPrice info={\"maxPriorityFeePerGas\":\"0x00\",\"maxFeePerGas\":\"0x00\"}"
+              }
+            ],
+            "gas": "0x3d0900"
+          }
+        ]
+      },
+      "domain": {
+        "states": {
+          "inputs": [
+            {
+              "id": "0x958cc55fd00296cd3af0e78323fb72acdcb20119cf3ccdb7f34a6e9a2cdd5e62",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "data": {
+                "amount": "1000003",
+                "owner": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                "salt": "0x6f689d73a20e61bbb89a7fc2910b9d2c1c7c7da1799f28e2425a6204c49e434f"
+              }
+            }
+          ],
+          "outputs": [
+            {
+              "id": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "data": {
+                "amount": "424217",
+                "owner": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+                "salt": "0x28b89638ce28ce40a0bb17f2d6434bf31e434503a456b2c5fd66d25cbca6e937"
+              }
+            },
+            {
+              "id": "0xdb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b6629862",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "data": {
+                "amount": "575786",
+                "owner": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                "salt": "0x955df8b2752081d69fe044cbe82d74234ab7706c5baecdad8d57357a474bfdb2"
+              }
+            }
+          ]
+        },
+        "transfers": [
+          {
+            "from": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+            "to": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+            "amount": "0x067919"
+          }
+        ],
+        "sender": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8"
+      },
+      "states": [
+        {
+          "schema": "type=NotoCoin(bytes32 salt,string owner,uint256 amount),labels=[owner,amount]",
+          "found": [
+            {
+              "id": "0x958cc55fd00296cd3af0e78323fb72acdcb20119cf3ccdb7f34a6e9a2cdd5e62",
+              "created": "2026-12-27T12:53:46.629307155Z",
+              "domain": "noto",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "amount": "1000003",
+                "owner": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                "salt": "0x6f689d73a20e61bbb89a7fc2910b9d2c1c7c7da1799f28e2425a6204c49e434f"
+              },
+              "confirmed": {
+                "transaction": "cc536a01-ba0d-499c-88e2-343dbaad0f20"
+              },
+              "spent": {
+                "transaction": "0aeaf966-b2ba-4a24-a109-26791529517c"
+              }
+            },
+            {
+              "id": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a",
+              "created": "2026-12-27T12:53:47.736929872Z",
+              "domain": "noto",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "amount": "424217",
+                "owner": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+                "salt": "0x28b89638ce28ce40a0bb17f2d6434bf31e434503a456b2c5fd66d25cbca6e937"
+              },
+              "confirmed": {
+                "transaction": "0aeaf966-b2ba-4a24-a109-26791529517c"
+              }
+            },
+            {
+              "id": "0xdb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b6629862",
+              "created": "2026-12-27T12:53:47.736979364Z",
+              "domain": "noto",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "amount": "575786",
+                "owner": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                "salt": "0x955df8b2752081d69fe044cbe82d74234ab7706c5baecdad8d57357a474bfdb2"
+              },
+              "confirmed": {
+                "transaction": "0aeaf966-b2ba-4a24-a109-26791529517c"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=NotoLockInfo(bytes32 salt,bytes32 lockId,address owner,address delegate),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=NotoLockInfo_V1(bytes32 salt,bytes32 lockId,address owner,address spender,bytes32 replaces,bytes32 spendTxId,bytes32[] spendOutputs,bytes spendData,bytes32[] cancelOutputs,bytes cancelData),labels=[lockId,owner,spender]",
+          "found": []
+        },
+        {
+          "schema": "type=NotoLockedCoin(bytes32 salt,bytes32 lockId,string owner,uint256 amount),labels=[lockId,owner]",
+          "found": []
+        },
+        {
+          "schema": "type=TransactionData(bytes32 salt,bytes data),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=TransactionData_V1(bytes32 salt,bytes data,uint64 variant),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=TransactionData_V2(bytes32 salt,bytes data,uint64 variant,address from),labels=[]",
+          "found": [
+            {
+              "id": "0x11cdf369aa8578540477d8ff3f992d5dd2ded87171b424733c16e5640174307e",
+              "created": "2026-12-27T12:53:46.62991101Z",
+              "domain": "noto",
+              "schema": "0x6aff8162370b8f8834bfcc9ace55e31130783fcebe647299b785ebd7cc19a258",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "data": "0x",
+                "from": "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                "salt": "0x7b97ae0984b6c65d68f0f4d8b04f73f5ff2b74b0f03bf703c0a7cedcb292c544",
+                "variant": "2"
+              }
+            },
+            {
+              "id": "0x4a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda",
+              "created": "2026-12-27T12:53:47.737231013Z",
+              "domain": "noto",
+              "schema": "0x6aff8162370b8f8834bfcc9ace55e31130783fcebe647299b785ebd7cc19a258",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "data": "0x",
+                "from": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                "salt": "0x7db48651e916d5a6cf39a27930411f85baf4d0c0cf8e8d52828d9e18ad3b6dea",
+                "variant": "2"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=NotoManifest(bytes32 salt,NotoManifestStateEntry[] states)NotoManifestStateEntry(bytes32 state,string[] participants),labels=[]",
+          "found": [
+            {
+              "id": "0xe6340268f691b88c0095970331b69b5c316eb85ea9a2fe95979115a90fe78644",
+              "created": "2026-12-27T12:53:46.629789152Z",
+              "domain": "noto",
+              "schema": "0x6f0923c2fe39e0d9e0486cbf5483df4c8b9f724a4969e9a8c23d76cb5782729e",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "salt": "0x620167535938b0c7e07bbb036cf9c78945a3f350f0b0c8600b68967029191bc0",
+                "states": [
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8"
+                    ],
+                    "state": "0x11cdf369aa8578540477d8ff3f992d5dd2ded87171b424733c16e5640174307e"
+                  },
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8"
+                    ],
+                    "state": "0x958cc55fd00296cd3af0e78323fb72acdcb20119cf3ccdb7f34a6e9a2cdd5e62"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "0x97c53030a90a1afb3a11cf1607ecf5f8132a92ffc12ea057857f28b2c7c7d8a8",
+              "created": "2026-12-27T12:53:47.737175941Z",
+              "domain": "noto",
+              "schema": "0x6f0923c2fe39e0d9e0486cbf5483df4c8b9f724a4969e9a8c23d76cb5782729e",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "salt": "0xac53ece8d23660309224bfa9d1f307425d2b090deacef8c7d05fbd5c345ebf54",
+                "states": [
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                      "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0"
+                    ],
+                    "state": "0x4a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda"
+                  },
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                      "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0"
+                    ],
+                    "state": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a"
+                  },
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8"
+                    ],
+                    "state": "0xdb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b6629862"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=MerkleTreeRoot(string smtName,bytes32 rootIndex),labels=[smtName]",
+          "found": []
+        },
+        {
+          "schema": "type=MerkleTreeNode(bytes32 refKey,bytes32 index,bytes1 type,bytes32 leftChild,bytes32 rightChild),labels=[refKey]",
+          "found": []
+        }
+      ]
+    },
+    "node2": {
+      "receipt": {
+        "id": "0aeaf966-b2ba-4a24-a109-26791529517c",
+        "sequence": 4,
+        "domain": "noto",
+        "success": true,
+        "transactionHash": "0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10",
+        "blockNumber": 171,
+        "transactionIndex": 0,
+        "source": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+        "states": {
+          "confirmed": [
+            {
+              "id": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a",
+              "created": "2026-12-27T12:53:48.033345983Z",
+              "domain": "noto",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "amount": "424217",
+                "owner": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+                "salt": "0x28b89638ce28ce40a0bb17f2d6434bf31e434503a456b2c5fd66d25cbca6e937"
+              }
+            }
+          ],
+          "info": [
+            {
+              "id": "0x97c53030a90a1afb3a11cf1607ecf5f8132a92ffc12ea057857f28b2c7c7d8a8",
+              "created": "2026-12-27T12:53:48.034241683Z",
+              "domain": "noto",
+              "schema": "0x6f0923c2fe39e0d9e0486cbf5483df4c8b9f724a4969e9a8c23d76cb5782729e",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "salt": "0xac53ece8d23660309224bfa9d1f307425d2b090deacef8c7d05fbd5c345ebf54",
+                "states": [
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                      "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0"
+                    ],
+                    "state": "0x4a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda"
+                  },
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                      "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0"
+                    ],
+                    "state": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a"
+                  },
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8"
+                    ],
+                    "state": "0xdb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b6629862"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "0x4a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda",
+              "created": "2026-12-27T12:53:48.035214415Z",
+              "domain": "noto",
+              "schema": "0x6aff8162370b8f8834bfcc9ace55e31130783fcebe647299b785ebd7cc19a258",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "data": "0x",
+                "from": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                "salt": "0x7db48651e916d5a6cf39a27930411f85baf4d0c0cf8e8d52828d9e18ad3b6dea",
+                "variant": "2"
+              }
+            }
+          ],
+          "unavailable": {
+            "confirmed": [
+              "0xdb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b6629862"
+            ],
+            "read": null,
+            "spent": [
+              "0x958cc55fd00296cd3af0e78323fb72acdcb20119cf3ccdb7f34a6e9a2cdd5e62"
+            ],
+            "info": null
+          }
+        },
+        "domainReceipt": {
+          "states": {
+            "outputs": [
+              {
+                "id": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a",
+                "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+                "data": {
+                  "amount": "424217",
+                  "owner": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+                  "salt": "0x28b89638ce28ce40a0bb17f2d6434bf31e434503a456b2c5fd66d25cbca6e937"
+                }
+              }
+            ]
+          },
+          "transfers": [
+            {
+              "to": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+              "amount": "0x067919"
+            }
+          ],
+          "sender": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8"
+        },
+        "public": []
+      },
+      "domain": {
+        "states": {
+          "outputs": [
+            {
+              "id": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "data": {
+                "amount": "424217",
+                "owner": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+                "salt": "0x28b89638ce28ce40a0bb17f2d6434bf31e434503a456b2c5fd66d25cbca6e937"
+              }
+            }
+          ]
+        },
+        "transfers": [
+          {
+            "to": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+            "amount": "0x067919"
+          }
+        ],
+        "sender": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8"
+      },
+      "states": [
+        {
+          "schema": "type=NotoCoin(bytes32 salt,string owner,uint256 amount),labels=[owner,amount]",
+          "found": [
+            {
+              "id": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a",
+              "created": "2026-12-27T12:53:48.033345983Z",
+              "domain": "noto",
+              "schema": "0x39aa9c8bb0d781b43c3da1beff4ab34043e45e007316ce77412c243868815a02",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "amount": "424217",
+                "owner": "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0",
+                "salt": "0x28b89638ce28ce40a0bb17f2d6434bf31e434503a456b2c5fd66d25cbca6e937"
+              },
+              "confirmed": {
+                "transaction": "0aeaf966-b2ba-4a24-a109-26791529517c"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=NotoLockInfo(bytes32 salt,bytes32 lockId,address owner,address delegate),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=NotoLockInfo_V1(bytes32 salt,bytes32 lockId,address owner,address spender,bytes32 replaces,bytes32 spendTxId,bytes32[] spendOutputs,bytes spendData,bytes32[] cancelOutputs,bytes cancelData),labels=[lockId,owner,spender]",
+          "found": []
+        },
+        {
+          "schema": "type=NotoLockedCoin(bytes32 salt,bytes32 lockId,string owner,uint256 amount),labels=[lockId,owner]",
+          "found": []
+        },
+        {
+          "schema": "type=TransactionData(bytes32 salt,bytes data),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=TransactionData_V1(bytes32 salt,bytes data,uint64 variant),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=TransactionData_V2(bytes32 salt,bytes data,uint64 variant,address from),labels=[]",
+          "found": [
+            {
+              "id": "0x4a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda",
+              "created": "2026-12-27T12:53:48.035214415Z",
+              "domain": "noto",
+              "schema": "0x6aff8162370b8f8834bfcc9ace55e31130783fcebe647299b785ebd7cc19a258",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "data": "0x",
+                "from": "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                "salt": "0x7db48651e916d5a6cf39a27930411f85baf4d0c0cf8e8d52828d9e18ad3b6dea",
+                "variant": "2"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=NotoManifest(bytes32 salt,NotoManifestStateEntry[] states)NotoManifestStateEntry(bytes32 state,string[] participants),labels=[]",
+          "found": [
+            {
+              "id": "0x97c53030a90a1afb3a11cf1607ecf5f8132a92ffc12ea057857f28b2c7c7d8a8",
+              "created": "2026-12-27T12:53:48.034241683Z",
+              "domain": "noto",
+              "schema": "0x6f0923c2fe39e0d9e0486cbf5483df4c8b9f724a4969e9a8c23d76cb5782729e",
+              "contractAddress": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+              "data": {
+                "salt": "0xac53ece8d23660309224bfa9d1f307425d2b090deacef8c7d05fbd5c345ebf54",
+                "states": [
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                      "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0"
+                    ],
+                    "state": "0x4a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda"
+                  },
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8",
+                      "0x33f5bdbaadc153686bc891fc9bce6d8ad15e53f0"
+                    ],
+                    "state": "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a"
+                  },
+                  {
+                    "participants": [
+                      "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+                      "0x255a8a2132ba44353b81c0b1121fc45d06a225e8"
+                    ],
+                    "state": "0xdb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b6629862"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=MerkleTreeRoot(string smtName,bytes32 rootIndex),labels=[smtName]",
+          "found": []
+        },
+        {
+          "schema": "type=MerkleTreeNode(bytes32 refKey,bytes32 index,bytes1 type,bytes32 leftChild,bytes32 rightChild),labels=[refKey]",
+          "found": []
+        }
+      ]
+    },
+    "node3": {
+      "receipt": {
+        "id": "0aeaf966-b2ba-4a24-a109-26791529517c",
+        "sequence": 4,
+        "domain": "noto",
+        "success": true,
+        "transactionHash": "0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10",
+        "blockNumber": 171,
+        "transactionIndex": 0,
+        "source": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+        "states": {
+          "unavailable": {
+            "confirmed": [
+              "0xdb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b6629862",
+              "0x5197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13a"
+            ],
+            "read": null,
+            "spent": [
+              "0x958cc55fd00296cd3af0e78323fb72acdcb20119cf3ccdb7f34a6e9a2cdd5e62"
+            ],
+            "info": [
+              "0x4a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda",
+              "0x97c53030a90a1afb3a11cf1607ecf5f8132a92ffc12ea057857f28b2c7c7d8a8"
+            ]
+          }
+        },
+        "domainReceiptError": "PD011658: A domain receipt is not yet available for transaction 0aeaf966-b2ba-4a24-a109-26791529517c as none of the private state data is available on the local node",
+        "public": []
+      },
+      "domain": {
+        "error": "PD011658: A domain receipt is not yet available for transaction 0aeaf966-b2ba-4a24-a109-26791529517c as none of the private state data is available on the local node"
+      },
+      "states": [
+        {
+          "schema": "type=NotoCoin(bytes32 salt,string owner,uint256 amount),labels=[owner,amount]",
+          "found": []
+        },
+        {
+          "schema": "type=NotoLockInfo(bytes32 salt,bytes32 lockId,address owner,address delegate),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=NotoLockInfo_V1(bytes32 salt,bytes32 lockId,address owner,address spender,bytes32 replaces,bytes32 spendTxId,bytes32[] spendOutputs,bytes spendData,bytes32[] cancelOutputs,bytes cancelData),labels=[lockId,owner,spender]",
+          "found": []
+        },
+        {
+          "schema": "type=NotoLockedCoin(bytes32 salt,bytes32 lockId,string owner,uint256 amount),labels=[lockId,owner]",
+          "found": []
+        },
+        {
+          "schema": "type=TransactionData(bytes32 salt,bytes data),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=TransactionData_V1(bytes32 salt,bytes data,uint64 variant),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=TransactionData_V2(bytes32 salt,bytes data,uint64 variant,address from),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=NotoManifest(bytes32 salt,NotoManifestStateEntry[] states)NotoManifestStateEntry(bytes32 state,string[] participants),labels=[]",
+          "found": []
+        },
+        {
+          "schema": "type=MerkleTreeRoot(string smtName,bytes32 rootIndex),labels=[smtName]",
+          "found": []
+        },
+        {
+          "schema": "type=MerkleTreeNode(bytes32 refKey,bytes32 index,bytes1 type,bytes32 leftChild,bytes32 rightChild),labels=[refKey]",
+          "found": []
+        }
+      ]
+    }
+  },
+  "besu": {
+    "tx": {
+      "accessList": [],
+      "blockHash": "0x5fe462f8e5410dc8d8bb6e2eef81a868d257c8deee02bfa20d8b2c43c678b140",
+      "blockNumber": "0xab",
+      "chainId": "0x539",
+      "from": "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+      "gas": "0x3d0900",
+      "gasPrice": "0x0",
+      "maxPriorityFeePerGas": "0x0",
+      "maxFeePerGas": "0x0",
+      "hash": "0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10",
+      "input": "0xd0f0be9d0aeaf966b2ba4a24a10926791529517c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000001c00000000000000000000000000000000000000000000000000000000000000001958cc55fd00296cd3af0e78323fb72acdcb20119cf3ccdb7f34a6e9a2cdd5e6200000000000000000000000000000000000000000000000000000000000000025197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13adb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b66298620000000000000000000000000000000000000000000000000000000000000041d2d3f7b29089d130aae4b4b6fb23cfb730ab56a1ee49d7bb8fe4ac93990d553e5f8edaa8603c27c2da8ca2991ca7da4f09029515e574eb61959aa0b93f12b04401000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000084000200000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000297c53030a90a1afb3a11cf1607ecf5f8132a92ffc12ea057857f28b2c7c7d8a84a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda00000000000000000000000000000000000000000000000000000000",
+      "nonce": "0x1",
+      "to": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+      "transactionIndex": "0x0",
+      "type": "0x2",
+      "value": "0x0",
+      "yParity": "0x0",
+      "v": "0x0",
+      "r": "0x4c0ca8d3162ebe7fe745006da36da80fe44bcdb77910741d333318a7935b7d74",
+      "s": "0x30bb694dc5311765201ec91427dd171a0158d79f524446888101b7ff088f8ef3"
+    },
+    "rc": {
+      "blockHash": "0x5fe462f8e5410dc8d8bb6e2eef81a868d257c8deee02bfa20d8b2c43c678b140",
+      "blockNumber": "0xab",
+      "contractAddress": null,
+      "cumulativeGasUsed": "0x1c416",
+      "from": "0x2e8222e4a264c901864f6b829d65dc0ff393ecb9",
+      "gasUsed": "0x1c416",
+      "effectiveGasPrice": "0x0",
+      "logs": [
+        {
+          "address": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+          "topics": [
+            "0x5c8f21be56ffd5f821a2df89667130d3c251c8df22c0d4b1f3677b4b54bb707b",
+            "0x0000000000000000000000002e8222e4a264c901864f6b829d65dc0ff393ecb9"
+          ],
+          "data": "0x0aeaf966b2ba4a24a10926791529517c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000001c00000000000000000000000000000000000000000000000000000000000000001958cc55fd00296cd3af0e78323fb72acdcb20119cf3ccdb7f34a6e9a2cdd5e6200000000000000000000000000000000000000000000000000000000000000025197f1ea5595806cdb7aa3a7e03bae9c12c429129cd155a893dad6244508d13adb51960deeefceb90d1d4365d91ebcfcd5786f2185460c206dfe4a47b66298620000000000000000000000000000000000000000000000000000000000000041d2d3f7b29089d130aae4b4b6fb23cfb730ab56a1ee49d7bb8fe4ac93990d553e5f8edaa8603c27c2da8ca2991ca7da4f09029515e574eb61959aa0b93f12b04401000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000084000200000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000297c53030a90a1afb3a11cf1607ecf5f8132a92ffc12ea057857f28b2c7c7d8a84a6b84d4632b43c276ae80c8789201f40fe167e71eb7adefa748056fc9a1bcda00000000000000000000000000000000000000000000000000000000",
+          "blockNumber": "0xab",
+          "transactionHash": "0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10",
+          "transactionIndex": "0x0",
+          "blockHash": "0x5fe462f8e5410dc8d8bb6e2eef81a868d257c8deee02bfa20d8b2c43c678b140",
+          "logIndex": "0x0",
+          "removed": false
+        }
+      ],
+      "logsBloom": "0x00000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000001000000000000000000400000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000010000000000000000000000000000000020000000000000000000400",
+      "status": "0x1",
+      "to": "0xf767256e9230eea0f1abc7e2dccb1de3af90e975",
+      "transactionHash": "0xd13794a42326a52b384cb439d1865a14cb07b85366f46f998635796b8fd1ab10",
+      "transactionIndex": "0x0",
+      "type": "0x2"
+    }
+  }
+}
