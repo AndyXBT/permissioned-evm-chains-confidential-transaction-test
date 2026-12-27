@@ -1,0 +1,18 @@
+Sun Dec 27 12:50:41 UTC 2026
+{"jsonrpc":"2.0","id":1,"result":"0x96"}
+{"jsonrpc":"2.0","id":1,"result":"0x99"}
+NAME                                READY   STATUS    RESTARTS        AGE
+besu-node1-0                        1/1     Running   6 (6m54s ago)   69m
+besu-node2-0                        1/1     Running   7 (6m54s ago)   69m
+besu-node3-0                        1/1     Running   6 (6m54s ago)   69m
+paladin-node1-0                     2/2     Running   8 (5m29s ago)   63m
+paladin-node2-0                     2/2     Running   6 (5m29s ago)   63m
+paladin-node3-0                     2/2     Running   6 (5m29s ago)   64m
+paladin-operator-5b9bf97868-kwn79   1/1     Running   6 (24m ago)     69m
+besu-node1-0 Unknown 255
+besu-node2-0 Unknown 255
+besu-node3-0 Unknown 255
+paladin-node1-0 Error Completed 1 0
+paladin-node2-0 Error Completed 1 0
+paladin-node3-0 Error Completed 1 0
+paladin-operator-5b9bf97868-kwn79 Completed 0
