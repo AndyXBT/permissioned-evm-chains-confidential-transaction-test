@@ -1,0 +1,60 @@
+
+2026/12/27 12:27:55 [32m/app/core/go/internal/filters/query_wrapper.go:67 [33mSLOW SQL >= 200ms
+[0m[31;1m[677.036ms] [33m[rows:0][35m SELECT "transactions"."id","transactions"."idempotency_key","transactions"."submit_mode","transactions"."type","transactions"."created","transactions"."abi_ref","transactions"."function","transactions"."domain","transactions"."from","transactions"."to","transactions"."data","TransactionReceipt"."transaction" AS "TransactionReceipt__transaction","TransactionReceipt"."sequence" AS "TransactionReceipt__sequence","TransactionReceipt"."indexed" AS "TransactionReceipt__indexed","TransactionReceipt"."domain" AS "TransactionReceipt__domain","TransactionReceipt"."success" AS "TransactionReceipt__success","TransactionReceipt"."tx_hash" AS "TransactionReceipt__tx_hash","TransactionReceipt"."block_number" AS "TransactionReceipt__block_number","TransactionReceipt"."tx_index" AS "TransactionReceipt__tx_index","TransactionReceipt"."log_index" AS "TransactionReceipt__log_index","TransactionReceipt"."source" AS "TransactionReceipt__source","TransactionReceipt"."failure_message" AS "TransactionReceipt__failure_message","TransactionReceipt"."revert_data" AS "TransactionReceipt__revert_data","TransactionReceipt"."contract_address" AS "TransactionReceipt__contract_address" FROM "transactions" LEFT JOIN "transaction_receipts" "TransactionReceipt" ON "transactions"."id" = "TransactionReceipt"."transaction" WHERE "TransactionReceipt"."transaction" IS NULL ORDER BY created ASC LIMIT 1000[0m
+[2026-12-27T12:27:56.848Z] DEBUG New JSON/RPC (HTTP) connection: remote=10.244.1.1:40554 local=10.244.1.23:8548 pid=1 req=7Uyp29wS
+[2026-12-27T12:27:58.800Z] DEBUG Engine polled 0 items to fill in 50 empty slots. component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:27:58.801Z] DEBUG Engine poll loop took 19.470106ms component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:27:58.801Z] DEBUG Engine polling complete: 0 transaction orchestrators were created, there are 0 transaction orchestrators in flight component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:01.801Z] DEBUG New JSON/RPC (HTTP) connection: remote=10.244.1.1:40556 local=10.244.1.23:8548 pid=1 req=7THPpQ2J
+[2026-12-27T12:28:03.786Z] DEBUG Engine polled 0 items to fill in 50 empty slots. component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:03.786Z] DEBUG Engine poll loop took 3.54131ms component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:03.786Z] DEBUG Engine polling complete: 0 transaction orchestrators were created, there are 0 transaction orchestrators in flight component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:06.810Z] DEBUG New JSON/RPC (HTTP) connection: remote=10.244.1.1:56970 local=10.244.1.23:8548 pid=1 req=EA9ugn99
+[2026-12-27T12:28:08.785Z] DEBUG Engine polled 0 items to fill in 50 empty slots. component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:08.785Z] DEBUG Engine poll loop took 4.558743ms component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:08.785Z] DEBUG Engine polling complete: 0 transaction orchestrators were created, there are 0 transaction orchestrators in flight component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:11.800Z] DEBUG New JSON/RPC (HTTP) connection: remote=10.244.1.1:56982 local=10.244.1.23:8548 pid=1 req=L5Lm9fdu
+[2026-12-27T12:28:13.783Z] DEBUG Engine polled 0 items to fill in 50 empty slots. component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:13.783Z] DEBUG Engine poll loop took 2.584696ms component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:13.783Z] DEBUG Engine polling complete: 0 transaction orchestrators were created, there are 0 transaction orchestrators in flight component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:16.800Z] DEBUG New JSON/RPC (HTTP) connection: remote=10.244.1.1:32838 local=10.244.1.23:8548 pid=1 req=GDtQB0J5
+[2026-12-27T12:28:17.229Z]  WARN WS ws://besu-node1.paladin.svc.cluster.local:8546 connect attempt 16 failed [-1]:  pid=1
+[2026-12-27T12:28:17.237Z]  WARN WS ws://besu-node1.paladin.svc.cluster.local:8546 connect attempt 16 failed [-1]:  component=blockindexer pid=1 role=blocklistener
+[2026-12-27T12:28:17.303Z] ERROR PD021103: Websocket connect failed: dial tcp 10.96.191.16:8546: connect: connection refused (attempt=16) pid=1
+[2026-12-27T12:28:17.307Z] DEBUG Retrying after 30.00 (failures=16) pid=1
+[2026-12-27T12:28:17.304Z] ERROR PD021103: Websocket connect failed: dial tcp 10.96.191.16:8546: connect: connection refused (attempt=16) component=blockindexer pid=1 role=blocklistener
+[2026-12-27T12:28:17.307Z] DEBUG Retrying after 30.00 (failures=16) component=blockindexer pid=1 role=blocklistener
+[2026-12-27T12:28:18.778Z] DEBUG Refreshing gas price cache component=publictxnmanager pid=1 role=public_tx_mgr
+[2026-12-27T12:28:18.779Z] DEBUG RPC[000000095] --> eth_feeHistory component=publictxnmanager pid=1 role=public_tx_mgr
+[2026-12-27T12:28:18.780Z] ERROR RPC[000000095] <-- ERROR: PD021105: Websocket send loop exited component=publictxnmanager pid=1 role=public_tx_mgr
+[2026-12-27T12:28:18.780Z] ERROR eth_feeHistory failed: PD020502: Backend RPC request failed: PD021105: Websocket send loop exited component=publictxnmanager pid=1 role=public_tx_mgr
+[2026-12-27T12:28:18.780Z] ERROR Failed to fetch fee history: PD020502: Backend RPC request failed: PD021105: Websocket send loop exited component=publictxnmanager pid=1 role=public_tx_mgr
+[2026-12-27T12:28:18.781Z]  WARN Failed to refresh gas price cache: PD011950: Failed to fetch fee history: PD020502: Backend RPC request failed: PD021105: Websocket send loop exited component=publictxnmanager pid=1 role=public_tx_mgr
+[2026-12-27T12:28:18.781Z] DEBUG Engine polled 0 items to fill in 50 empty slots. component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:18.781Z] DEBUG Engine poll loop took 1.216051ms component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:18.781Z] DEBUG Engine polling complete: 0 transaction orchestrators were created, there are 0 transaction orchestrators in flight component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:19.717Z] DEBUG RPC[000000419] --> eth_getFilterChanges component=blockindexer pid=1 role=blocklistener
+[2026-12-27T12:28:19.764Z] ERROR RPC[000000419] <-- ERROR: PD021105: Websocket send loop exited component=blockindexer pid=1 role=blocklistener
+[2026-12-27T12:28:19.795Z] ERROR Failed to query block filter changes: PD020502: Backend RPC request failed: PD021105: Websocket send loop exited component=blockindexer pid=1 role=blocklistener
+[2026-12-27T12:28:19.795Z] DEBUG Retrying after 30.00 (failures=15) component=blockindexer pid=1 role=blocklistener
+[2026-12-27T12:28:21.008Z] DEBUG peer reaper before=0 reaped=0 component=transportmanager pid=1
+[2026-12-27T12:28:21.802Z] DEBUG New JSON/RPC (HTTP) connection: remote=10.244.1.1:32850 local=10.244.1.23:8548 pid=1 req=KAwC7EOX
+[2026-12-27T12:28:23.784Z] DEBUG Engine polled 0 items to fill in 50 empty slots. component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:23.784Z] DEBUG Engine poll loop took 3.603809ms component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:23.787Z] DEBUG Engine polling complete: 0 transaction orchestrators were created, there are 0 transaction orchestrators in flight component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:26.807Z] DEBUG New JSON/RPC (HTTP) connection: remote=10.244.1.1:37176 local=10.244.1.23:8548 pid=1 req=JQJC2pPR
+[2026-12-27T12:28:28.823Z] DEBUG Engine polled 0 items to fill in 50 empty slots. component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:28.823Z] DEBUG Engine poll loop took 42.70272ms component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:28.823Z] DEBUG Engine polling complete: 0 transaction orchestrators were created, there are 0 transaction orchestrators in flight component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:31.804Z] DEBUG New JSON/RPC (HTTP) connection: remote=10.244.1.1:37188 local=10.244.1.23:8548 pid=1 req=ATSYJWcj
+[2026-12-27T12:28:33.782Z] DEBUG Engine polled 0 items to fill in 50 empty slots. component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:33.782Z] DEBUG Engine poll loop took 722.6µs component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:33.782Z] DEBUG Engine polling complete: 0 transaction orchestrators were created, there are 0 transaction orchestrators in flight component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:36.802Z] DEBUG New JSON/RPC (HTTP) connection: remote=10.244.1.1:60718 local=10.244.1.23:8548 pid=1 req=enVWaF_V
+[2026-12-27T12:28:38.786Z] DEBUG Engine polled 0 items to fill in 50 empty slots. component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:38.786Z] DEBUG Engine poll loop took 4.795084ms component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:38.786Z] DEBUG Engine polling complete: 0 transaction orchestrators were created, there are 0 transaction orchestrators in flight component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:41.804Z] DEBUG New JSON/RPC (HTTP) connection: remote=10.244.1.1:60730 local=10.244.1.23:8548 pid=1 req=z56xs2KT
+[2026-12-27T12:28:43.807Z] DEBUG Engine polled 0 items to fill in 50 empty slots. component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:43.807Z] DEBUG Engine poll loop took 11.484415ms component=publictxnmanager pid=1 role=engine-loop
+[2026-12-27T12:28:43.808Z] DEBUG Engine polling complete: 0 transaction orchestrators were created, there are 0 transaction orchestrators in flight component=publictxnmanager pid=1 role=engine-loop
