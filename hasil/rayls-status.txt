@@ -1,0 +1,118 @@
+]633;E;date;1805f97b-47b8-4512-a743-7e9253a88e83]633;CSun Dec 27 17:53:09 UTC 2026
+Rayls CLI v2.1.0
+SERVICE               STATUS
+audit-explorer        Up 11 minutes
+certs-init            Exited (0) 16 minutes ago
+contracts             Up 16 minutes (healthy)
+governance-api        Restarting (0) 59 seconds ago
+governance-flagger    Restarting (0) 57 seconds ago
+governance-listener   Restarting (0) 57 seconds ago
+kos-a                 Up 11 minutes
+kos-b                 Up 10 minutes
+kos-c                 Up 11 minutes
+nats                  Up 16 minutes (healthy)
+postgres              Up 16 minutes (healthy)
+privacy-node-a        Up 16 minutes (healthy)
+privacy-node-a-init   Exited (0) 16 minutes ago
+privacy-node-b        Up 16 minutes (healthy)
+privacy-node-b-init   Exited (0) 16 minutes ago
+privacy-node-c        Up 16 minutes (healthy)
+privacy-node-c-init   Exited (0) 16 minutes ago
+private-network-hub   Up 16 minutes (healthy)
+proofs-api            Up 16 minutes (healthy)
+public-chain          Up 16 minutes (healthy)
+public-chain-init     Exited (0) 16 minutes ago
+pubrelayer-a          Up 11 minutes
+pubrelayer-b          Up 11 minutes
+pubrelayer-c          Up 11 minutes
+relayer-a             Up 11 minutes
+relayer-b             Up 11 minutes
+relayer-c             Up 11 minutes
+task('batch-transfer:erc20-batch-token
+task('benchmark:enygma-single-transfer
+task('dvp:enygma:erc721:cancel
+task('dvp:enygma:erc721:swap
+task('dvp:erc721:enygma:cancel
+task('dvp:erc721:enygma:swap
+task('dvp:enygma:withdraw
+task('dvp:enygma:deposit
+task('dvp:enygma:erc1155:swap
+task('dvp:erc1155:enygma:swap
+task('dvp:erc1155:enygma:cancel
+task('dvp:enygma:erc1155:cancel
+task('tokens:statuses
+task('tokens:approve-hub
+task('tokens:approve-pn
+task('unfreeze-token
+task('tokens:erc1155:send
+task('tokens:erc1155:check-resource-id
+task("tokens:erc1155:mint
+task("tokens:erc1155:deploy
+task("tokens:erc1155:deploy_test
+task('tokens:erc1155:get-balance
+task('tokens:erc1155:burn
+task('freeze-token
+task('check-frozen-token
+task('tokens:approve-last-batch-hub
+task('tokens:approve-last-batch-pn
+task('tokens:enygma:send-cross
+task('tokens:enygma:send-cross-from-linear
+task("tokens:enygma:deploy
+task("tokens:enygma:deploy_test
+task('tokens:enygma:burn
+task('tokens:enygma:send-cross-from
+task('tokens:enygma:mint
+task('tokens:enygma:send-cross-linear
+task("tokens:enygma:get-balance
+task('tokens:erc721:burn
+task('tokens:erc721:get-balance
+task('tokens:erc721:deploy
+task('tokens:erc721:deploy_test
+task('tokens:erc721:send
+task("tokens:erc721:mint
+task('tokens:erc721:check-resource-id
+task('tokens:erc20:set-allowance
+task('tokens:erc20:send
+task('tokens:erc20:burn
+task("tokens:erc20:get-balance
+task('tokens:erc20:mint
+task('tokens:erc20:send-batch
+task('tokens:erc20:get-infos
+task('tokens:erc20:deploy
+task('tokens:erc20:deploy_test
+task('tokens:register
+task('tokens:approve-last-hub
+task('tokens:approve-last-pn
+task('tokens:approve-all-hub
+task('tokens:approve-all-pn
+running
+CTS_SERVICE_B_URL
+CTS_SERVICE_A_URL
+PRIVACY_NODE_A_RPC_URL
+DEV_MODE
+CUSTOM_GID
+PUBLIC_CHAIN_ID
+GOVERNANCE_PATH
+PUBLIC_CHAIN_RPC_URL
+HUB_ENABLED
+RELAYER_PATH
+PRIVATE_KEY_SYSTEM
+CUSTOM_UID
+PNH_RPC_URL
+PUBLIC_RELAYER_FUND_AMOUNT_ETH
+PUBLIC_CHAIN_ENABLED
+PNH_CHAIN_ID
+PRIVACY_NODE_C_RPC_URL
+PNH_ENABLED
+PARTICIPANT_LIST
+GOVERNANCE_ENABLED
+PRIVACY_NODE_B_RPC_URL
+CTS_SERVICE_C_URL
+OPS_API_ENABLED
+PATH
+NODE_VERSION
+YARN_VERSION
+SHELL
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       6.7Gi       275Mi       108Mi       9.1Gi       9.0Gi
+Swap:             0B          0B          0B
