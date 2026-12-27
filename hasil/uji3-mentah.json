@@ -1,0 +1,1296 @@
+{
+  "nodes": {
+    "node1": {
+      "receipt": {
+        "id": "e09b9325-68c8-4a65-a400-142a3f6ead76",
+        "sequence": 48,
+        "domain": "zeto",
+        "success": true,
+        "transactionHash": "0x074410f9cc708b1b305501b1fd4e57e08d9841b8426591f233b754baac51dcbe",
+        "blockNumber": 265,
+        "transactionIndex": 0,
+        "source": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+        "states": {
+          "confirmed": [
+            {
+              "id": "0x4358084605b0ce828e026ea7cf5ad8453e3f7dfe633744cca062fac3b8ec93ae",
+              "created": "2026-12-27T13:08:42.362167262Z",
+              "domain": "zeto",
+              "schema": "0xe70c9f6c95d0978a90161a958f9735b98861d55a5a184a003f1a27bb1c4e0bb9",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "rootIndex": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "smtName": "smt_Zeto_AnonNullifier_0x23776f143a95c4429496ccea1e82f3c5d685ad84"
+              }
+            },
+            {
+              "id": "0xfee150ce06f199acb5832e6f4b8351439313b560c6c2c144fb9b38d0360f6eb3",
+              "created": "2026-12-27T13:08:42.362188071Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "refKey": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x53bbc2371e152ec8858348742ae442baa4e9a835549a9c47e5bafbd8aa0ca49e",
+              "created": "2026-12-27T13:08:42.362211595Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x46fdea507584056651db6ffaafcf3f92e68ac591c6c20ce1a2e2fe3df1750830",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              }
+            },
+            {
+              "id": "0x8353bb2ae569f86ada32bd4195c2918b22b0e6d45783923540731c6a72485a0d",
+              "created": "2026-12-27T13:08:42.36223564Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "refKey": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "rightChild": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x9607ff0754466d5feead1e8d2e3537fd83eb895d492b9d80d4fd278ad0e43f8e",
+              "created": "2026-12-27T13:08:42.36225154Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x89fc67ecc07fabae4c13069a5e8596976829905646b070825938b0e11bfdd02c",
+              "created": "2026-12-27T13:08:42.36227337Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "refKey": "0x21b022f8c35f36cd588484d028359e327f619e2852daa43b019777bfcaabe105",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x6f22162450bd3dd28c631565e5175879895d5fd988962c54e54153418c531871",
+              "created": "2026-12-27T13:08:42.362288749Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x3c7d2c979363520f45b5649e2aa199881062013eb5b36a79844f1db806a18702",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              }
+            },
+            {
+              "id": "0x510bc47371febf0f34d0243a3257f733de55821cbb2fd4dbc419289b17bc5120",
+              "created": "2026-12-27T13:08:42.362304508Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "refKey": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              }
+            }
+          ],
+          "unavailable": {
+            "confirmed": [
+              "0x300875f13dfee2a2e10cc2c691c58ae6923fcfaffa6fdb516605847550eafd46",
+              "0x0287a106b81d4f84796ab3b53e0162108899a12a9e64b5450f526393972c7d3c"
+            ],
+            "read": null,
+            "spent": [
+              "0x07c3c4ddf6c4dcf1eb3a5aa7bb7514460e8f61ac4a5a5fffb1d85e03cee66d98",
+              "0x0000000000000000000000000000000000000000000000000000000000000000"
+            ],
+            "info": [
+              "0xdb0a9ba2608178c983adb4781401ee9f59cba0c15e9cd71fe5efdf93790ae932"
+            ]
+          }
+        },
+        "domainReceiptError": "PD011206: DOMAIN zeto returned error: PD210102: Not implemented. See state receipt for coin transfers",
+        "public": []
+      },
+      "domain": {
+        "error": "PD011206: DOMAIN zeto returned error: PD210102: Not implemented. See state receipt for coin transfers"
+      },
+      "states": [
+        {
+          "schema": "type=ZetoCoin(uint256 salt,bytes32 owner,uint256 amount,bool locked),labels=[owner,locked]",
+          "found": [
+            {
+              "id": "0x0d14de4ead45d19e2f669bf7eef74b0332a24901c7b4341ef56625b048e4ca5a",
+              "created": "2026-12-27T13:08:25.646702584Z",
+              "domain": "zeto",
+              "schema": "0xd1e282ebfb46fa529899fc18513388d49bb99087bde77560c2b978911148407e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "amount": "1000003",
+                "locked": false,
+                "owner": "0x445fb669f1bba523bf75950418e824ec96dea916f345c3eb6b60835729b3bb9e",
+                "salt": "4579924899964155344044818014566985870493797386620129354030246720060077265346"
+              },
+              "confirmed": {
+                "transaction": "454bbee7-c4b4-468b-a229-a9ce40141372"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=ZetoNFToken(uint256 salt,string uri,bytes32 owner,uint256 tokenID),labels=[owner,tokenID]",
+          "found": []
+        },
+        {
+          "schema": "type=MerkleTreeRoot(string smtName,bytes32 rootIndex),labels=[smtName]",
+          "found": [
+            {
+              "id": "0x99654fa8b628db16e59d7d081df81b6898774168d1ed723f3cd9b7eefda1dc4a",
+              "created": "2026-12-27T13:08:27.082960695Z",
+              "domain": "zeto",
+              "schema": "0xe70c9f6c95d0978a90161a958f9735b98861d55a5a184a003f1a27bb1c4e0bb9",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "rootIndex": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "smtName": "smt_Zeto_AnonNullifier_0x23776f143a95c4429496ccea1e82f3c5d685ad84"
+              },
+              "confirmed": {
+                "transaction": "454bbee7-c4b4-468b-a229-a9ce40141372"
+              }
+            },
+            {
+              "id": "0x4358084605b0ce828e026ea7cf5ad8453e3f7dfe633744cca062fac3b8ec93ae",
+              "created": "2026-12-27T13:08:42.362167262Z",
+              "domain": "zeto",
+              "schema": "0xe70c9f6c95d0978a90161a958f9735b98861d55a5a184a003f1a27bb1c4e0bb9",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "rootIndex": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "smtName": "smt_Zeto_AnonNullifier_0x23776f143a95c4429496ccea1e82f3c5d685ad84"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=MerkleTreeNode(bytes32 refKey,bytes32 index,bytes1 type,bytes32 leftChild,bytes32 rightChild),labels=[refKey]",
+          "found": [
+            {
+              "id": "0xa9ecd27210e41f8721fb0623dc9e91df69cf03dc893606088b7d20965ba94f2f",
+              "created": "2026-12-27T13:08:27.084322734Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x5acae448b02566f51e34b4c70149a232034bf7eef79b662f9ed145ad4ede140d",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              },
+              "confirmed": {
+                "transaction": "454bbee7-c4b4-468b-a229-a9ce40141372"
+              }
+            },
+            {
+              "id": "0xfee150ce06f199acb5832e6f4b8351439313b560c6c2c144fb9b38d0360f6eb3",
+              "created": "2026-12-27T13:08:42.362188071Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "refKey": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x53bbc2371e152ec8858348742ae442baa4e9a835549a9c47e5bafbd8aa0ca49e",
+              "created": "2026-12-27T13:08:42.362211595Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x46fdea507584056651db6ffaafcf3f92e68ac591c6c20ce1a2e2fe3df1750830",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x8353bb2ae569f86ada32bd4195c2918b22b0e6d45783923540731c6a72485a0d",
+              "created": "2026-12-27T13:08:42.36223564Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "refKey": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "rightChild": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x9607ff0754466d5feead1e8d2e3537fd83eb895d492b9d80d4fd278ad0e43f8e",
+              "created": "2026-12-27T13:08:42.36225154Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x89fc67ecc07fabae4c13069a5e8596976829905646b070825938b0e11bfdd02c",
+              "created": "2026-12-27T13:08:42.36227337Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "refKey": "0x21b022f8c35f36cd588484d028359e327f619e2852daa43b019777bfcaabe105",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x6f22162450bd3dd28c631565e5175879895d5fd988962c54e54153418c531871",
+              "created": "2026-12-27T13:08:42.362288749Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x3c7d2c979363520f45b5649e2aa199881062013eb5b36a79844f1db806a18702",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x510bc47371febf0f34d0243a3257f733de55821cbb2fd4dbc419289b17bc5120",
+              "created": "2026-12-27T13:08:42.362304508Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "refKey": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=TransactionData(bytes32 salt,bytes data),labels=[]",
+          "found": [
+            {
+              "id": "0x4bb990cdeb82a3abd0f1c7be59e767a0abeb5bcece1671386c27ad265fece66d",
+              "created": "2026-12-27T13:08:25.64711866Z",
+              "domain": "zeto",
+              "schema": "0x8ae0bf89d3e134d8409faf861b9f96fc8fb29fed68722d8aa56643ce7158aa05",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "data": "0x",
+                "salt": "0x2499a186d5e43b23954e1b44663c9f013635837df6710f2662993b028636b399"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "node2": {
+      "receipt": {
+        "id": "e09b9325-68c8-4a65-a400-142a3f6ead76",
+        "sequence": 10,
+        "domain": "zeto",
+        "success": true,
+        "transactionHash": "0x074410f9cc708b1b305501b1fd4e57e08d9841b8426591f233b754baac51dcbe",
+        "blockNumber": 265,
+        "transactionIndex": 0,
+        "source": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+        "states": {
+          "spent": [
+            {
+              "id": "0x0d14de4ead45d19e2f669bf7eef74b0332a24901c7b4341ef56625b048e4ca5a",
+              "created": "2026-12-27T13:08:25.973192136Z",
+              "domain": "zeto",
+              "schema": "0xd1e282ebfb46fa529899fc18513388d49bb99087bde77560c2b978911148407e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "amount": "1000003",
+                "locked": false,
+                "owner": "0x445fb669f1bba523bf75950418e824ec96dea916f345c3eb6b60835729b3bb9e",
+                "salt": "4579924899964155344044818014566985870493797386620129354030246720060077265346"
+              }
+            }
+          ],
+          "confirmed": [
+            {
+              "id": "0x300875f13dfee2a2e10cc2c691c58ae6923fcfaffa6fdb516605847550eafd46",
+              "created": "2026-12-27T13:08:40.138185173Z",
+              "domain": "zeto",
+              "schema": "0xd1e282ebfb46fa529899fc18513388d49bb99087bde77560c2b978911148407e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "amount": "424217",
+                "locked": false,
+                "owner": "0xb2eda4a521d6e92cee7e875824d6f665a924fbc1f28b436818dc575e2cfa649f",
+                "salt": "4128178788950272983314013033858640595041738952769508778562187562633978258467"
+              }
+            },
+            {
+              "id": "0x0287a106b81d4f84796ab3b53e0162108899a12a9e64b5450f526393972c7d3c",
+              "created": "2026-12-27T13:08:40.138225568Z",
+              "domain": "zeto",
+              "schema": "0xd1e282ebfb46fa529899fc18513388d49bb99087bde77560c2b978911148407e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "amount": "575786",
+                "locked": false,
+                "owner": "0x445fb669f1bba523bf75950418e824ec96dea916f345c3eb6b60835729b3bb9e",
+                "salt": "19396525021658914134518902249798305928192701386950849587660837343916545152365"
+              }
+            },
+            {
+              "id": "0x4358084605b0ce828e026ea7cf5ad8453e3f7dfe633744cca062fac3b8ec93ae",
+              "created": "2026-12-27T13:08:42.393915119Z",
+              "domain": "zeto",
+              "schema": "0xe70c9f6c95d0978a90161a958f9735b98861d55a5a184a003f1a27bb1c4e0bb9",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "rootIndex": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "smtName": "smt_Zeto_AnonNullifier_0x23776f143a95c4429496ccea1e82f3c5d685ad84"
+              }
+            },
+            {
+              "id": "0x53bbc2371e152ec8858348742ae442baa4e9a835549a9c47e5bafbd8aa0ca49e",
+              "created": "2026-12-27T13:08:42.393943542Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x46fdea507584056651db6ffaafcf3f92e68ac591c6c20ce1a2e2fe3df1750830",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              }
+            },
+            {
+              "id": "0x6f22162450bd3dd28c631565e5175879895d5fd988962c54e54153418c531871",
+              "created": "2026-12-27T13:08:42.393963229Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x3c7d2c979363520f45b5649e2aa199881062013eb5b36a79844f1db806a18702",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              }
+            },
+            {
+              "id": "0x510bc47371febf0f34d0243a3257f733de55821cbb2fd4dbc419289b17bc5120",
+              "created": "2026-12-27T13:08:42.393981032Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "refKey": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0xfee150ce06f199acb5832e6f4b8351439313b560c6c2c144fb9b38d0360f6eb3",
+              "created": "2026-12-27T13:08:42.394000889Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "refKey": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x8353bb2ae569f86ada32bd4195c2918b22b0e6d45783923540731c6a72485a0d",
+              "created": "2026-12-27T13:08:42.394020776Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "refKey": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "rightChild": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x9607ff0754466d5feead1e8d2e3537fd83eb895d492b9d80d4fd278ad0e43f8e",
+              "created": "2026-12-27T13:08:42.394037197Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x89fc67ecc07fabae4c13069a5e8596976829905646b070825938b0e11bfdd02c",
+              "created": "2026-12-27T13:08:42.394053317Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "refKey": "0x21b022f8c35f36cd588484d028359e327f619e2852daa43b019777bfcaabe105",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              }
+            }
+          ],
+          "info": [
+            {
+              "id": "0xdb0a9ba2608178c983adb4781401ee9f59cba0c15e9cd71fe5efdf93790ae932",
+              "created": "2026-12-27T13:08:40.138293214Z",
+              "domain": "zeto",
+              "schema": "0x8ae0bf89d3e134d8409faf861b9f96fc8fb29fed68722d8aa56643ce7158aa05",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "data": "0x",
+                "salt": "0x2d3738440a88c862a9161ea6f5ce779db42317fffa3e256103644a776c50ef1b"
+              }
+            }
+          ],
+          "unavailable": {
+            "confirmed": null,
+            "read": null,
+            "spent": [
+              "0x0000000000000000000000000000000000000000000000000000000000000000"
+            ],
+            "info": null
+          }
+        },
+        "domainReceiptError": "PD011206: DOMAIN zeto returned error: PD210102: Not implemented. See state receipt for coin transfers",
+        "public": [
+          {
+            "localId": 3,
+            "to": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+            "data": "0x22414cf3000000000000000000000000000000000000000000000000000000000000018000000000000000000000000000000000000000000000000000000000000001e00b1b7b3537724aaa667f8f79fca3f5d7b33a47e1d9d1f1e603a9d2db222202e40cd41d55ec6e46d40ac2e0825a1602851522eda05ea56f319a4c5986587e731a2c4a9a58557364a0d6c98736add58b26e69a3196500664ebd4f46615cd268c6a05374b19195c9b0d1d9887506d3ed6fd889f02a9c7b5fad738216a66cf2a4704107402636730bf983c20329556dbf22825091983ce0a5168438236dbd37138c41bc7f9faef09ad47ce36b8751eaf44b9a87561836da642cc1f54d37211bff404139da8dea35b1c4338e981269d3ff94e37b7ff7834c3282c81b2cddbb595c1091bb23d65ec557f55fd02b6a932b5e8edce42d0b7aaf06d0d90d98d77ee56a8e41d6a1d7849d8ca3e8292321facbb77acf42e2a49c7bb167363dcd63f610dfdde0000000000000000000000000000000000000000000000000000000000000240000000000000000000000000000000000000000000000000000000000000000207c3c4ddf6c4dcf1eb3a5aa7bb7514460e8f61ac4a5a5fffb1d85e03cee66d9800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002300875f13dfee2a2e10cc2c691c58ae6923fcfaffa6fdb516605847550eafd460287a106b81d4f84796ab3b53e0162108899a12a9e64b5450f526393972c7d3c000000000000000000000000000000000000000000000000000000000000008400010000e09b932568c84a65a400142a3f6ead760000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001db0a9ba2608178c983adb4781401ee9f59cba0c15e9cd71fe5efdf93790ae93200000000000000000000000000000000000000000000000000000000",
+            "from": "0xca375df4cf6c3685e431d9a4ca16639ec62b4f23",
+            "nonce": "0x0",
+            "created": "2026-12-27T13:08:40.182270931Z",
+            "dispatcher": "node2",
+            "completedAt": "2026-12-27T13:08:42.292767328Z",
+            "transactionHash": "0x074410f9cc708b1b305501b1fd4e57e08d9841b8426591f233b754baac51dcbe",
+            "success": true,
+            "submissions": [
+              {
+                "time": "2026-12-27T13:08:40.290638534Z",
+                "transactionHash": "0x074410f9cc708b1b305501b1fd4e57e08d9841b8426591f233b754baac51dcbe",
+                "maxPriorityFeePerGas": "0x00",
+                "maxFeePerGas": "0x00"
+              }
+            ],
+            "activity": [
+              {
+                "time": "2026-12-27T13:08:42.3047929Z",
+                "message": "PD011931: PubTx[INFO] from=0xca375df4cf6c3685e431d9a4ca16639ec62b4f23 nonce=0 subStatus=Received action=StateTransition info={\"status\":\"confirm_received\"}"
+              },
+              {
+                "time": "2026-12-27T13:08:40.388417673Z",
+                "message": "PD011931: PubTx[INFO] from=0xca375df4cf6c3685e431d9a4ca16639ec62b4f23 nonce=0 subStatus=Received action=SubmitTransaction info={\"txHash\":\"0x074410f9cc708b1b305501b1fd4e57e08d9841b8426591f233b754baac51dcbe\"}"
+              },
+              {
+                "time": "2026-12-27T13:08:40.290719845Z",
+                "message": "PD011931: PubTx[INFO] from=0xca375df4cf6c3685e431d9a4ca16639ec62b4f23 nonce=0 subStatus=Received action=Sign info={\"hash\":\"0x074410f9cc708b1b305501b1fd4e57e08d9841b8426591f233b754baac51dcbe\"}"
+              },
+              {
+                "time": "2026-12-27T13:08:40.287580143Z",
+                "message": "PD011931: PubTx[INFO] from=0xca375df4cf6c3685e431d9a4ca16639ec62b4f23 nonce=0 subStatus=Received action=RetrieveGasPrice info={\"maxPriorityFeePerGas\":\"0x00\",\"maxFeePerGas\":\"0x00\"}"
+              }
+            ],
+            "gas": "0x3d0900"
+          }
+        ]
+      },
+      "domain": {
+        "error": "PD011206: DOMAIN zeto returned error: PD210102: Not implemented. See state receipt for coin transfers"
+      },
+      "states": [
+        {
+          "schema": "type=ZetoCoin(uint256 salt,bytes32 owner,uint256 amount,bool locked),labels=[owner,locked]",
+          "found": [
+            {
+              "id": "0x0d14de4ead45d19e2f669bf7eef74b0332a24901c7b4341ef56625b048e4ca5a",
+              "created": "2026-12-27T13:08:25.973192136Z",
+              "domain": "zeto",
+              "schema": "0xd1e282ebfb46fa529899fc18513388d49bb99087bde77560c2b978911148407e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "amount": "1000003",
+                "locked": false,
+                "owner": "0x445fb669f1bba523bf75950418e824ec96dea916f345c3eb6b60835729b3bb9e",
+                "salt": "4579924899964155344044818014566985870493797386620129354030246720060077265346"
+              },
+              "confirmed": {
+                "transaction": "454bbee7-c4b4-468b-a229-a9ce40141372"
+              }
+            },
+            {
+              "id": "0x300875f13dfee2a2e10cc2c691c58ae6923fcfaffa6fdb516605847550eafd46",
+              "created": "2026-12-27T13:08:40.138185173Z",
+              "domain": "zeto",
+              "schema": "0xd1e282ebfb46fa529899fc18513388d49bb99087bde77560c2b978911148407e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "amount": "424217",
+                "locked": false,
+                "owner": "0xb2eda4a521d6e92cee7e875824d6f665a924fbc1f28b436818dc575e2cfa649f",
+                "salt": "4128178788950272983314013033858640595041738952769508778562187562633978258467"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x0287a106b81d4f84796ab3b53e0162108899a12a9e64b5450f526393972c7d3c",
+              "created": "2026-12-27T13:08:40.138225568Z",
+              "domain": "zeto",
+              "schema": "0xd1e282ebfb46fa529899fc18513388d49bb99087bde77560c2b978911148407e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "amount": "575786",
+                "locked": false,
+                "owner": "0x445fb669f1bba523bf75950418e824ec96dea916f345c3eb6b60835729b3bb9e",
+                "salt": "19396525021658914134518902249798305928192701386950849587660837343916545152365"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=ZetoNFToken(uint256 salt,string uri,bytes32 owner,uint256 tokenID),labels=[owner,tokenID]",
+          "found": []
+        },
+        {
+          "schema": "type=MerkleTreeRoot(string smtName,bytes32 rootIndex),labels=[smtName]",
+          "found": [
+            {
+              "id": "0x99654fa8b628db16e59d7d081df81b6898774168d1ed723f3cd9b7eefda1dc4a",
+              "created": "2026-12-27T13:08:27.045337965Z",
+              "domain": "zeto",
+              "schema": "0xe70c9f6c95d0978a90161a958f9735b98861d55a5a184a003f1a27bb1c4e0bb9",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "rootIndex": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "smtName": "smt_Zeto_AnonNullifier_0x23776f143a95c4429496ccea1e82f3c5d685ad84"
+              },
+              "confirmed": {
+                "transaction": "454bbee7-c4b4-468b-a229-a9ce40141372"
+              }
+            },
+            {
+              "id": "0x4358084605b0ce828e026ea7cf5ad8453e3f7dfe633744cca062fac3b8ec93ae",
+              "created": "2026-12-27T13:08:42.393915119Z",
+              "domain": "zeto",
+              "schema": "0xe70c9f6c95d0978a90161a958f9735b98861d55a5a184a003f1a27bb1c4e0bb9",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "rootIndex": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "smtName": "smt_Zeto_AnonNullifier_0x23776f143a95c4429496ccea1e82f3c5d685ad84"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=MerkleTreeNode(bytes32 refKey,bytes32 index,bytes1 type,bytes32 leftChild,bytes32 rightChild),labels=[refKey]",
+          "found": [
+            {
+              "id": "0xa9ecd27210e41f8721fb0623dc9e91df69cf03dc893606088b7d20965ba94f2f",
+              "created": "2026-12-27T13:08:27.04587685Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x5acae448b02566f51e34b4c70149a232034bf7eef79b662f9ed145ad4ede140d",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              },
+              "confirmed": {
+                "transaction": "454bbee7-c4b4-468b-a229-a9ce40141372"
+              }
+            },
+            {
+              "id": "0x53bbc2371e152ec8858348742ae442baa4e9a835549a9c47e5bafbd8aa0ca49e",
+              "created": "2026-12-27T13:08:42.393943542Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x46fdea507584056651db6ffaafcf3f92e68ac591c6c20ce1a2e2fe3df1750830",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x6f22162450bd3dd28c631565e5175879895d5fd988962c54e54153418c531871",
+              "created": "2026-12-27T13:08:42.393963229Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x3c7d2c979363520f45b5649e2aa199881062013eb5b36a79844f1db806a18702",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x510bc47371febf0f34d0243a3257f733de55821cbb2fd4dbc419289b17bc5120",
+              "created": "2026-12-27T13:08:42.393981032Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "refKey": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0xfee150ce06f199acb5832e6f4b8351439313b560c6c2c144fb9b38d0360f6eb3",
+              "created": "2026-12-27T13:08:42.394000889Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "refKey": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x8353bb2ae569f86ada32bd4195c2918b22b0e6d45783923540731c6a72485a0d",
+              "created": "2026-12-27T13:08:42.394020776Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "refKey": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "rightChild": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x9607ff0754466d5feead1e8d2e3537fd83eb895d492b9d80d4fd278ad0e43f8e",
+              "created": "2026-12-27T13:08:42.394037197Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x89fc67ecc07fabae4c13069a5e8596976829905646b070825938b0e11bfdd02c",
+              "created": "2026-12-27T13:08:42.394053317Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "refKey": "0x21b022f8c35f36cd588484d028359e327f619e2852daa43b019777bfcaabe105",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=TransactionData(bytes32 salt,bytes data),labels=[]",
+          "found": [
+            {
+              "id": "0x4bb990cdeb82a3abd0f1c7be59e767a0abeb5bcece1671386c27ad265fece66d",
+              "created": "2026-12-27T13:08:25.973468861Z",
+              "domain": "zeto",
+              "schema": "0x8ae0bf89d3e134d8409faf861b9f96fc8fb29fed68722d8aa56643ce7158aa05",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "data": "0x",
+                "salt": "0x2499a186d5e43b23954e1b44663c9f013635837df6710f2662993b028636b399"
+              }
+            },
+            {
+              "id": "0xdb0a9ba2608178c983adb4781401ee9f59cba0c15e9cd71fe5efdf93790ae932",
+              "created": "2026-12-27T13:08:40.138293214Z",
+              "domain": "zeto",
+              "schema": "0x8ae0bf89d3e134d8409faf861b9f96fc8fb29fed68722d8aa56643ce7158aa05",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "data": "0x",
+                "salt": "0x2d3738440a88c862a9161ea6f5ce779db42317fffa3e256103644a776c50ef1b"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "node3": {
+      "receipt": {
+        "id": "e09b9325-68c8-4a65-a400-142a3f6ead76",
+        "sequence": 10,
+        "domain": "zeto",
+        "success": true,
+        "transactionHash": "0x074410f9cc708b1b305501b1fd4e57e08d9841b8426591f233b754baac51dcbe",
+        "blockNumber": 265,
+        "transactionIndex": 0,
+        "source": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+        "states": {
+          "confirmed": [
+            {
+              "id": "0x300875f13dfee2a2e10cc2c691c58ae6923fcfaffa6fdb516605847550eafd46",
+              "created": "2026-12-27T13:08:40.53384269Z",
+              "domain": "zeto",
+              "schema": "0xd1e282ebfb46fa529899fc18513388d49bb99087bde77560c2b978911148407e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "amount": "424217",
+                "locked": false,
+                "owner": "0xb2eda4a521d6e92cee7e875824d6f665a924fbc1f28b436818dc575e2cfa649f",
+                "salt": "4128178788950272983314013033858640595041738952769508778562187562633978258467"
+              }
+            },
+            {
+              "id": "0x4358084605b0ce828e026ea7cf5ad8453e3f7dfe633744cca062fac3b8ec93ae",
+              "created": "2026-12-27T13:08:42.307433824Z",
+              "domain": "zeto",
+              "schema": "0xe70c9f6c95d0978a90161a958f9735b98861d55a5a184a003f1a27bb1c4e0bb9",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "rootIndex": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "smtName": "smt_Zeto_AnonNullifier_0x23776f143a95c4429496ccea1e82f3c5d685ad84"
+              }
+            },
+            {
+              "id": "0x8353bb2ae569f86ada32bd4195c2918b22b0e6d45783923540731c6a72485a0d",
+              "created": "2026-12-27T13:08:42.307486793Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "refKey": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "rightChild": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x6f22162450bd3dd28c631565e5175879895d5fd988962c54e54153418c531871",
+              "created": "2026-12-27T13:08:42.307507621Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x3c7d2c979363520f45b5649e2aa199881062013eb5b36a79844f1db806a18702",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              }
+            },
+            {
+              "id": "0x510bc47371febf0f34d0243a3257f733de55821cbb2fd4dbc419289b17bc5120",
+              "created": "2026-12-27T13:08:42.307525024Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "refKey": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0xfee150ce06f199acb5832e6f4b8351439313b560c6c2c144fb9b38d0360f6eb3",
+              "created": "2026-12-27T13:08:42.307548557Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "refKey": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x9607ff0754466d5feead1e8d2e3537fd83eb895d492b9d80d4fd278ad0e43f8e",
+              "created": "2026-12-27T13:08:42.307568074Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x89fc67ecc07fabae4c13069a5e8596976829905646b070825938b0e11bfdd02c",
+              "created": "2026-12-27T13:08:42.307587991Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "refKey": "0x21b022f8c35f36cd588484d028359e327f619e2852daa43b019777bfcaabe105",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              }
+            },
+            {
+              "id": "0x53bbc2371e152ec8858348742ae442baa4e9a835549a9c47e5bafbd8aa0ca49e",
+              "created": "2026-12-27T13:08:42.307630561Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x46fdea507584056651db6ffaafcf3f92e68ac591c6c20ce1a2e2fe3df1750830",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              }
+            }
+          ],
+          "info": [
+            {
+              "id": "0xdb0a9ba2608178c983adb4781401ee9f59cba0c15e9cd71fe5efdf93790ae932",
+              "created": "2026-12-27T13:08:40.534095994Z",
+              "domain": "zeto",
+              "schema": "0x8ae0bf89d3e134d8409faf861b9f96fc8fb29fed68722d8aa56643ce7158aa05",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "data": "0x",
+                "salt": "0x2d3738440a88c862a9161ea6f5ce779db42317fffa3e256103644a776c50ef1b"
+              }
+            }
+          ],
+          "unavailable": {
+            "confirmed": [
+              "0x0287a106b81d4f84796ab3b53e0162108899a12a9e64b5450f526393972c7d3c"
+            ],
+            "read": null,
+            "spent": [
+              "0x07c3c4ddf6c4dcf1eb3a5aa7bb7514460e8f61ac4a5a5fffb1d85e03cee66d98",
+              "0x0000000000000000000000000000000000000000000000000000000000000000"
+            ],
+            "info": null
+          }
+        },
+        "domainReceiptError": "PD011206: DOMAIN zeto returned error: PD210102: Not implemented. See state receipt for coin transfers",
+        "public": []
+      },
+      "domain": {
+        "error": "PD011206: DOMAIN zeto returned error: PD210102: Not implemented. See state receipt for coin transfers"
+      },
+      "states": [
+        {
+          "schema": "type=ZetoCoin(uint256 salt,bytes32 owner,uint256 amount,bool locked),labels=[owner,locked]",
+          "found": [
+            {
+              "id": "0x300875f13dfee2a2e10cc2c691c58ae6923fcfaffa6fdb516605847550eafd46",
+              "created": "2026-12-27T13:08:40.53384269Z",
+              "domain": "zeto",
+              "schema": "0xd1e282ebfb46fa529899fc18513388d49bb99087bde77560c2b978911148407e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "amount": "424217",
+                "locked": false,
+                "owner": "0xb2eda4a521d6e92cee7e875824d6f665a924fbc1f28b436818dc575e2cfa649f",
+                "salt": "4128178788950272983314013033858640595041738952769508778562187562633978258467"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=ZetoNFToken(uint256 salt,string uri,bytes32 owner,uint256 tokenID),labels=[owner,tokenID]",
+          "found": []
+        },
+        {
+          "schema": "type=MerkleTreeRoot(string smtName,bytes32 rootIndex),labels=[smtName]",
+          "found": [
+            {
+              "id": "0x99654fa8b628db16e59d7d081df81b6898774168d1ed723f3cd9b7eefda1dc4a",
+              "created": "2026-12-27T13:08:27.128905848Z",
+              "domain": "zeto",
+              "schema": "0xe70c9f6c95d0978a90161a958f9735b98861d55a5a184a003f1a27bb1c4e0bb9",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "rootIndex": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "smtName": "smt_Zeto_AnonNullifier_0x23776f143a95c4429496ccea1e82f3c5d685ad84"
+              },
+              "confirmed": {
+                "transaction": "454bbee7-c4b4-468b-a229-a9ce40141372"
+              }
+            },
+            {
+              "id": "0x4358084605b0ce828e026ea7cf5ad8453e3f7dfe633744cca062fac3b8ec93ae",
+              "created": "2026-12-27T13:08:42.307433824Z",
+              "domain": "zeto",
+              "schema": "0xe70c9f6c95d0978a90161a958f9735b98861d55a5a184a003f1a27bb1c4e0bb9",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "rootIndex": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "smtName": "smt_Zeto_AnonNullifier_0x23776f143a95c4429496ccea1e82f3c5d685ad84"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=MerkleTreeNode(bytes32 refKey,bytes32 index,bytes1 type,bytes32 leftChild,bytes32 rightChild),labels=[refKey]",
+          "found": [
+            {
+              "id": "0xa9ecd27210e41f8721fb0623dc9e91df69cf03dc893606088b7d20965ba94f2f",
+              "created": "2026-12-27T13:08:27.129235673Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x5acae448b02566f51e34b4c70149a232034bf7eef79b662f9ed145ad4ede140d",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              },
+              "confirmed": {
+                "transaction": "454bbee7-c4b4-468b-a229-a9ce40141372"
+              }
+            },
+            {
+              "id": "0x8353bb2ae569f86ada32bd4195c2918b22b0e6d45783923540731c6a72485a0d",
+              "created": "2026-12-27T13:08:42.307486793Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xe4022222dbd2a903e6f1d1d9e1473ab3d7f5a3fc798f7f66aa4a7237357b1b0b",
+                "refKey": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "rightChild": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x6f22162450bd3dd28c631565e5175879895d5fd988962c54e54153418c531871",
+              "created": "2026-12-27T13:08:42.307507621Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x3c7d2c979363520f45b5649e2aa199881062013eb5b36a79844f1db806a18702",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x510bc47371febf0f34d0243a3257f733de55821cbb2fd4dbc419289b17bc5120",
+              "created": "2026-12-27T13:08:42.307525024Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0xc6ec10e6fd9c921dc893a06df98f282c41ff39d1b751436baff7adf1d883f92f",
+                "refKey": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0xfee150ce06f199acb5832e6f4b8351439313b560c6c2c144fb9b38d0360f6eb3",
+              "created": "2026-12-27T13:08:42.307548557Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x4af092fbf842865dc48a3f9d8d936575c609db7855c10fac9e6c525195b81f13",
+                "refKey": "0xe4f744b799d26d9bac6d6e8f9d265b8ca78f65ce34003dd8deb33985ae64340e",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x9607ff0754466d5feead1e8d2e3537fd83eb895d492b9d80d4fd278ad0e43f8e",
+              "created": "2026-12-27T13:08:42.307568074Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "rightChild": "0xf9a55571c138b5766710bd2b1364d71adbbe88709182bacc00121961a22e2a04",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x89fc67ecc07fabae4c13069a5e8596976829905646b070825938b0e11bfdd02c",
+              "created": "2026-12-27T13:08:42.307587991Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "leftChild": "0x8a5f9aceddf38f31e93cd601b2c7d2dd223f858bbbc10884d2eccc5277056f27",
+                "refKey": "0x21b022f8c35f36cd588484d028359e327f619e2852daa43b019777bfcaabe105",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x01"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            },
+            {
+              "id": "0x53bbc2371e152ec8858348742ae442baa4e9a835549a9c47e5bafbd8aa0ca49e",
+              "created": "2026-12-27T13:08:42.307630561Z",
+              "domain": "zeto",
+              "schema": "0xaba7957edf824c602f4762f59a753b09d7c64599295747c9c6ad5e1213f8470e",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "index": "0x46fdea507584056651db6ffaafcf3f92e68ac591c6c20ce1a2e2fe3df1750830",
+                "leftChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "refKey": "0x5dbcdb4a14ae412c15f2757884d1709374c127321926e199c4dbdd1929b5101d",
+                "rightChild": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                "type": "0x02"
+              },
+              "confirmed": {
+                "transaction": "e09b9325-68c8-4a65-a400-142a3f6ead76"
+              }
+            }
+          ]
+        },
+        {
+          "schema": "type=TransactionData(bytes32 salt,bytes data),labels=[]",
+          "found": [
+            {
+              "id": "0xdb0a9ba2608178c983adb4781401ee9f59cba0c15e9cd71fe5efdf93790ae932",
+              "created": "2026-12-27T13:08:40.534095994Z",
+              "domain": "zeto",
+              "schema": "0x8ae0bf89d3e134d8409faf861b9f96fc8fb29fed68722d8aa56643ce7158aa05",
+              "contractAddress": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+              "data": {
+                "data": "0x",
+                "salt": "0x2d3738440a88c862a9161ea6f5ce779db42317fffa3e256103644a776c50ef1b"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "besu": {
+    "tx": {
+      "accessList": [],
+      "blockHash": "0x4e3fd0d7d6c511ce30ac4db8d0102f3a1e18541bcf4e259767c2f1dd424d8be1",
+      "blockNumber": "0x109",
+      "chainId": "0x539",
+      "from": "0xca375df4cf6c3685e431d9a4ca16639ec62b4f23",
+      "gas": "0x3d0900",
+      "gasPrice": "0x0",
+      "maxPriorityFeePerGas": "0x0",
+      "maxFeePerGas": "0x0",
+      "hash": "0x074410f9cc708b1b305501b1fd4e57e08d9841b8426591f233b754baac51dcbe",
+      "input": "0x22414cf3000000000000000000000000000000000000000000000000000000000000018000000000000000000000000000000000000000000000000000000000000001e00b1b7b3537724aaa667f8f79fca3f5d7b33a47e1d9d1f1e603a9d2db222202e40cd41d55ec6e46d40ac2e0825a1602851522eda05ea56f319a4c5986587e731a2c4a9a58557364a0d6c98736add58b26e69a3196500664ebd4f46615cd268c6a05374b19195c9b0d1d9887506d3ed6fd889f02a9c7b5fad738216a66cf2a4704107402636730bf983c20329556dbf22825091983ce0a5168438236dbd37138c41bc7f9faef09ad47ce36b8751eaf44b9a87561836da642cc1f54d37211bff404139da8dea35b1c4338e981269d3ff94e37b7ff7834c3282c81b2cddbb595c1091bb23d65ec557f55fd02b6a932b5e8edce42d0b7aaf06d0d90d98d77ee56a8e41d6a1d7849d8ca3e8292321facbb77acf42e2a49c7bb167363dcd63f610dfdde0000000000000000000000000000000000000000000000000000000000000240000000000000000000000000000000000000000000000000000000000000000207c3c4ddf6c4dcf1eb3a5aa7bb7514460e8f61ac4a5a5fffb1d85e03cee66d9800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002300875f13dfee2a2e10cc2c691c58ae6923fcfaffa6fdb516605847550eafd460287a106b81d4f84796ab3b53e0162108899a12a9e64b5450f526393972c7d3c000000000000000000000000000000000000000000000000000000000000008400010000e09b932568c84a65a400142a3f6ead760000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001db0a9ba2608178c983adb4781401ee9f59cba0c15e9cd71fe5efdf93790ae93200000000000000000000000000000000000000000000000000000000",
+      "nonce": "0x0",
+      "to": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+      "transactionIndex": "0x0",
+      "type": "0x2",
+      "value": "0x0",
+      "yParity": "0x1",
+      "v": "0x1",
+      "r": "0x71e9131ad34932f5e795df747502ef1ccfd07dc821ad392068a562129c64807e",
+      "s": "0x486c14d3c4fee4e0f812bb1ff32af8bbe77ee427b2a724f5fd6cba9bc8533090"
+    },
+    "rc": {
+      "blockHash": "0x4e3fd0d7d6c511ce30ac4db8d0102f3a1e18541bcf4e259767c2f1dd424d8be1",
+      "blockNumber": "0x109",
+      "contractAddress": null,
+      "cumulativeGasUsed": "0x17a253",
+      "from": "0xca375df4cf6c3685e431d9a4ca16639ec62b4f23",
+      "gasUsed": "0x17a253",
+      "effectiveGasPrice": "0x0",
+      "logs": [
+        {
+          "address": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+          "topics": [
+            "0xcb56a7130431b68e0e636f24584d40580490c1bf882bef3701f317d47ba98c38",
+            "0x000000000000000000000000ca375df4cf6c3685e431d9a4ca16639ec62b4f23"
+          ],
+          "data": "0x000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000c00000000000000000000000000000000000000000000000000000000000000120000000000000000000000000000000000000000000000000000000000000000207c3c4ddf6c4dcf1eb3a5aa7bb7514460e8f61ac4a5a5fffb1d85e03cee66d9800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002300875f13dfee2a2e10cc2c691c58ae6923fcfaffa6fdb516605847550eafd460287a106b81d4f84796ab3b53e0162108899a12a9e64b5450f526393972c7d3c000000000000000000000000000000000000000000000000000000000000008400010000e09b932568c84a65a400142a3f6ead760000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000001db0a9ba2608178c983adb4781401ee9f59cba0c15e9cd71fe5efdf93790ae93200000000000000000000000000000000000000000000000000000000",
+          "blockNumber": "0x109",
+          "transactionHash": "0x074410f9cc708b1b305501b1fd4e57e08d9841b8426591f233b754baac51dcbe",
+          "transactionIndex": "0x0",
+          "blockHash": "0x4e3fd0d7d6c511ce30ac4db8d0102f3a1e18541bcf4e259767c2f1dd424d8be1",
+          "logIndex": "0x0",
+          "removed": false
+        }
+      ],
+      "logsBloom": "0x00000000000000000000000000000000000000080000000000000000000000000000000000000000000100010000000000000000000000008000000000000000000800000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000",
+      "status": "0x1",
+      "to": "0x23776f143a95c4429496ccea1e82f3c5d685ad84",
+      "transactionHash": "0x074410f9cc708b1b305501b1fd4e57e08d9841b8426591f233b754baac51dcbe",
+      "transactionIndex": "0x0",
+      "type": "0x2"
+    }
+  }
+}
