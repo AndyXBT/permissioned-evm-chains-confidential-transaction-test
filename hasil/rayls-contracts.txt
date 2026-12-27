@@ -1,0 +1,150 @@
+📊 NonceManager initialized with starting nonce: 35
+📊 NonceManager initialized with starting nonce: 35
+
+📦 Deploying AccessManager libraries...
+  📦 Deploying batch of 4 contracts...
+    📦 Deploying 4 regular contracts in parallel...
+  🎫 Allocated nonce: 35
+  🎫 Allocated nonce: 36
+  🎫 Allocated nonce: 37
+  🎫 Allocated nonce: 38
+    [Nonce 35] 🚀 Deploying AccessManagerAuthLib...
+    [Nonce 36] 🚀 Deploying AccessManagerEnumerationLib...
+    [Nonce 37] 🚀 Deploying AccessManagerContractScopedLib...
+    [Nonce 38] 🚀 Deploying AccessManagerRoleConfigLib...
+    ✅ [Nonce 37] AccessManagerContractScopedLib deployed to 0xf5059a5D33d5853360D16C683c16e67980206f36 (1275ms)
+       ⏱️  Breakdown: getSigner=3ms | getFactory=170ms | deploy=80ms | waitDeploy=1022ms | getAddr=0ms
+    ✅ [Nonce 38] AccessManagerRoleConfigLib deployed to 0x95401dc811bb5740090279Ba06cfA8fcF6113778 (1276ms)
+       ⏱️  Breakdown: getSigner=3ms | getFactory=173ms | deploy=79ms | waitDeploy=1021ms | getAddr=0ms
+    ✅ [Nonce 36] AccessManagerEnumerationLib deployed to 0x851356ae760d987E095750cCeb3bC6014560891C (1278ms)
+       ⏱️  Breakdown: getSigner=3ms | getFactory=164ms | deploy=91ms | waitDeploy=1020ms | getAddr=0ms
+    ✅ [Nonce 35] AccessManagerAuthLib deployed to 0x1613beB3B2C4f22Ee086B2b38C1476A3cE7f78E8 (1281ms)
+       ⏱️  Breakdown: getSigner=5ms | getFactory=180ms | deploy=76ms | waitDeploy=1020ms | getAddr=0ms
+  ✅ Batch complete - 4 contracts deployed in 1282ms
+  📦 Deploying batch of 1 contracts...
+    📦 Deploying 1 regular contracts in parallel...
+  🎫 Allocated nonce: 39
+    [Nonce 39] 🚀 Deploying AccessManagerScheduleLib...
+    ✅ [Nonce 39] AccessManagerScheduleLib deployed to 0x998abeb3E57409262aE5b751f60747921B33613E (1013ms)
+       ⏱️  Breakdown: getSigner=1ms | getFactory=2ms | deploy=6ms | waitDeploy=1004ms | getAddr=0ms
+  ✅ Batch complete - 1 contracts deployed in 1013ms
+  ✓ AccessManager libraries deployed
+
+📦 Deploying RaylsAccessManagerV1 (access authority)...
+  📦 Deploying batch of 1 contracts...
+    📦 Deploying 1 UUPS proxies in PARALLEL...
+       🔍 Phase 0: Validating 1 contracts IN PARALLEL...
+    ✅ RaylsAccessManagerV1: UUPS validation passed
+    ✅ RaylsAccessManagerV1: Storage safety checks passed
+       ✅ Validation complete (28ms)
+       🔧 Phase 1: Preparing 1 factories...
+       ✅ Factories ready (36ms)
+       🔧 Phase 2: Deploying 1 implementations IN PARALLEL...
+  🎫 Allocated nonce: 40
+         [1/1] Submitting impl RaylsAccessManager (nonce 40)...
+       🔧 Phase 2b: Waiting for 1 impls to mine...
+         [1] ✓ Impl RaylsAccessManager mined at 0x70e0bA845a1A0F2DA3359C97E0285013525FFC49
+       ✅ All impls deployed (2025ms)
+       🔧 Phase 3: Deploying 1 proxies IN PARALLEL...
+  🎫 Allocated nonce: 41
+         [1/1] Submitting proxy RaylsAccessManager (nonce 41)...
+       🔧 Phase 3b: Waiting for 1 proxies to mine...
+         [1] ✓ Proxy RaylsAccessManager mined at 0x4826533B4897376654Bb4d4AD88B7faFD0C98528
+       ✅ All proxies deployed (1516ms)
+       🎯 TOTAL: 3577ms for 1 proxies
+       📝 Recording 1 deployments to manifest...
+📝 Recorded proxy: 0x4826533B4897376654Bb4d4AD88B7faFD0C98528
+💾 Saved manifest: .openzeppelin/unknown-12347.json
+📝 Recorded implementation: 0x70e0bA845a1A0F2DA3359C97E0285013525FFC49
+   Layout hash: 4f53cda18c2baa0c...
+   Storage slots: 0
+💾 Saved manifest: .openzeppelin/unknown-12347.json
+       ✅ Manifest recording complete (27ms)
+  ✅ Batch complete - 1 contracts deployed in 3604ms
+  ✓ RaylsAccessManagerV1 deployed at 0x4826533B4897376654Bb4d4AD88B7faFD0C98528
+
+📋 STEP 2: DEPLOYING CONTRACTS IN BATCHES
+
+📦 BATCH 1 (COMBINED): Registries + RN Independent Contracts
+  📦 Deploying batch of 4 contracts...
+    📦 Deploying 4 UUPS proxies in PARALLEL...
+       🔍 Phase 0: Validating 4 contracts IN PARALLEL...
+    ✅ RNMessageExecutorV1: UUPS validation passed
+    ✅ RNMessageExecutorV1: Storage safety checks passed
+    ✅ RNMessageDispatcherV1: UUPS validation passed
+    ✅ RNMessageDispatcherV1: Storage safety checks passed
+    ✅ DeploymentProxyRegistryV1: UUPS validation passed
+    ✅ DeploymentProxyRegistryV1: Storage safety checks passed
+    ✅ RNUserGovernanceV1: UUPS validation passed
+    ✅ RNUserGovernanceV1: Storage safety checks passed
+       ✅ Validation complete (96ms)
+       🔧 Phase 1: Preparing 4 factories...
+       ✅ Factories ready (114ms)
+       🔧 Phase 2: Deploying 4 implementations IN PARALLEL...
+  🎫 Allocated nonce: 42
+         [1/4] Submitting impl DeploymentProxyRegistry (nonce 42)...
+  🎫 Allocated nonce: 43
+         [2/4] Submitting impl RNUserGovernance (nonce 43)...
+  🎫 Allocated nonce: 44
+         [3/4] Submitting impl RNMessageExecutor (nonce 44)...
+  🎫 Allocated nonce: 45
+         [4/4] Submitting impl RNMessageDispatcher (nonce 45)...
+       🔧 Phase 2b: Waiting for 4 impls to mine...
+         [3] ✓ Impl RNMessageExecutor mined at 0x8f86403A4DE0BB5791fa46B8e795C547942fE4Cf
+         [4] ✓ Impl RNMessageDispatcher mined at 0x9d4454B023096f34B160D6B654540c56A1F81688
+         [1] ✓ Impl DeploymentProxyRegistry mined at 0x99bbA657f2BbC93c02D617f8bA121cB8Fc104Acf
+         [2] ✓ Impl RNUserGovernance mined at 0x0E801D84Fa97b50751Dbf25036d067dCf18858bF
+       ✅ All impls deployed (1064ms)
+       🔧 Phase 3: Deploying 4 proxies IN PARALLEL...
+  🎫 Allocated nonce: 46
+         [1/4] Submitting proxy DeploymentProxyRegistry (nonce 46)...
+  🎫 Allocated nonce: 47
+         [2/4] Submitting proxy RNUserGovernance (nonce 47)...
+  🎫 Allocated nonce: 48
+         [3/4] Submitting proxy RNMessageExecutor (nonce 48)...
+  🎫 Allocated nonce: 49
+         [4/4] Submitting proxy RNMessageDispatcher (nonce 49)...
+       🔧 Phase 3b: Waiting for 4 proxies to mine...
+         [1] ✓ Proxy DeploymentProxyRegistry mined at 0x5eb3Bc0a489C5A8288765d2336659EbCA68FCd00
+         [2] ✓ Proxy RNUserGovernance mined at 0x36C02dA8a0983159322a80FFE9F24b1acfF8B570
+         [3] ✓ Proxy RNMessageExecutor mined at 0x809d550fca64d94Bd9F66E60752A544199cfAC3D
+         [4] ✓ Proxy RNMessageDispatcher mined at 0x4c5859f0F772848b2D91F1D83E2Fe57935348029
+       ✅ All proxies deployed (1037ms)
+       🎯 TOTAL: 2215ms for 4 proxies
+       📝 Recording 4 deployments to manifest...
+📝 Recorded proxy: 0x5eb3Bc0a489C5A8288765d2336659EbCA68FCd00
+💾 Saved manifest: .openzeppelin/unknown-12347.json
+📝 Recorded implementation: 0x99bbA657f2BbC93c02D617f8bA121cB8Fc104Acf
+   Layout hash: 091ab4362d429225...
+   Storage slots: 2
+💾 Saved manifest: .openzeppelin/unknown-12347.json
+📝 Recorded proxy: 0x36C02dA8a0983159322a80FFE9F24b1acfF8B570
+💾 Saved manifest: .openzeppelin/unknown-12347.json
+ℹ️  Implementation with same layout already recorded
+📝 Recorded proxy: 0x809d550fca64d94Bd9F66E60752A544199cfAC3D
+💾 Saved manifest: .openzeppelin/unknown-12347.json
+📝 Recorded implementation: 0x8f86403A4DE0BB5791fa46B8e795C547942fE4Cf
+   Layout hash: 00cd5d81c2a81da6...
+   Storage slots: 5
+💾 Saved manifest: .openzeppelin/unknown-12347.json
+📝 Recorded proxy: 0x4c5859f0F772848b2D91F1D83E2Fe57935348029
+💾 Saved manifest: .openzeppelin/unknown-12347.json
+📝 Recorded implementation: 0x9d4454B023096f34B160D6B654540c56A1F81688
+   Layout hash: 4756e5a4f1695d6c...
+   Storage slots: 1
+💾 Saved manifest: .openzeppelin/unknown-12347.json
+       ✅ Manifest recording complete (79ms)
+  ✅ Batch complete - 4 contracts deployed in 2294ms
+
+📋  RN System
+
+📦 BATCH 2: Rayls Node Dependent Contracts
+An unexpected error occurred:
+
+Error: PUBLIC_CHAIN_ID not set
+    at deployRaylsNodeSystemBatch (/parfin/rayls-privacy-contracts/hardhat/tasks/deploy/privacy-node-batches.ts:40:24)
+    at SimpleTaskDefinition.action (/parfin/rayls-privacy-contracts/hardhat/tasks/deploy/privacy-node.ts:164:39)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
+    at async Environment.run (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14)
+    at async main (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/cli.ts:325:7)
