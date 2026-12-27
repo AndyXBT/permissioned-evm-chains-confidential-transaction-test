@@ -1,0 +1,50 @@
+]633;E;date;1805f97b-47b8-4512-a743-7e9253a88e83]633;CSun Dec 27 17:11:12 UTC 2026
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Rayls CLI v2.1.0
+Commit: b6d190c
+Built: 2026-08-21T15:21:49Z
+Docker Compose version v5.6.1
+SERVICE               STATUS                              IMAGE
+audit-explorer        Created                             public.ecr.aws/w0k9o1t3/rayls-demo/rayls-audit-explorer:latest
+certs-init            Exited (0) 2 minutes ago            alpine:3.20
+contracts             Exited (3) Less than a second ago   public.ecr.aws/w0k9o1t3/rayls-demo/rayls-contracts:latest
+governance-api        Created                             public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-api:latest
+governance-flagger    Created                             public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-flagger:latest
+governance-listener   Created                             public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-listener:latest
+kos-a                 Created                             public.ecr.aws/w0k9o1t3/rayls-demo/rayls-kos:latest
+kos-b                 Created                             public.ecr.aws/w0k9o1t3/rayls-demo/rayls-kos:latest
+kos-c                 Created                             public.ecr.aws/w0k9o1t3/rayls-demo/rayls-kos:latest
+nats                  Up 2 minutes (healthy)              public.ecr.aws/w0k9o1t3/rayls-demo/rayls-nats:latest
+postgres              Up 2 minutes (healthy)              postgres:17.3-bookworm
+privacy-node-a        Up 2 minutes (healthy)              public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+privacy-node-a-init   Exited (0) 2 minutes ago            public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+privacy-node-b        Up 2 minutes (healthy)              public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+privacy-node-b-init   Exited (0) 2 minutes ago            public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+privacy-node-c        Up 2 minutes (healthy)              public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+privacy-node-c-init   Exited (0) 2 minutes ago            public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+private-network-hub   Up 2 minutes (healthy)              public.ecr.aws/w0k9o1t3/rayls-demo/rayls-private-network-hub:latest
+proofs-api            Up 2 minutes (healthy)              public.ecr.aws/w0k9o1t3/rayls-demo/rayls-proof-api:latest
+relayer-a             Created                             public.ecr.aws/w0k9o1t3/rayls-demo/rayls-relayer:latest
+relayer-b             Created                             public.ecr.aws/w0k9o1t3/rayls-demo/rayls-relayer:latest
+relayer-c             Created                             public.ecr.aws/w0k9o1t3/rayls-demo/rayls-relayer:latest
+ Container rayls-pn-contracts-1 Error dependency contracts failed to start
+ Container rayls-pn-contracts-1 Error dependency contracts failed to start
+ Container rayls-pn-contracts-1 Error dependency contracts failed to start
+ Container rayls-pn-contracts-1 Error dependency contracts failed to start
+ Container rayls-pn-contracts-1 Error dependency contracts failed to start
+ Container rayls-pn-contracts-1 Error dependency contracts failed to start
+dependency failed to start: container rayls-pn-contracts-1 exited (3)
+Error: failed to start stack: exit status 1
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.7Gi       933Mi        79Mi        12Gi        12Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/loop4       32G   21G  9.5G  69% /workspaces
