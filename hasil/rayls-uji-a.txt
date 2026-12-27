@@ -1,0 +1,105 @@
+]633;E;date;1805f97b-47b8-4512-a743-7e9253a88e83]633;CSun Dec 27 18:14:24 UTC 2026
+### tokens:enygma:deploy --pn A --name UJI --symbol UJI
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           2.19s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    2.25s
+
+Deploying ProductionEnygmaToken token on A...
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G[?25hToken Deployed At Address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+Stored TOKEN_UJI_ADDRESS=0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057 in /parfin/rayls-privacy-contracts/.env
+Next step — register the token:
+npx hardhat tokens:register --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+### tokens:approve-last-hub
+
+An unexpected error occurred:
+TypeError: Cannot read properties of undefined (reading 'symbol')
+    at SimpleTaskDefinition.approveLastHubToken [as action] (/parfin/rayls-privacy-contracts/hardhat/tasks/tokens/approveLastToken.ts:39:65)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
+    at async Environment.run (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14)
+    at async main (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/cli.ts:325:7)
+### tokens:statuses
+Error HH306: The '--token-address' parameter of task 'tokens:statuses' expects a value, but none was passed.
+
+HardhatError: HH306: The '--token-address' parameter of task 'tokens:statuses' expects a value, but none was passed.
+    at ArgumentsParser._addTaskDefaultArguments (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/ArgumentsParser.ts:248:15)
+    at ArgumentsParser._parseTaskParamArguments (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/ArgumentsParser.ts:221:10)
+    at ArgumentsParser.parseTaskArguments (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/ArgumentsParser.ts:181:12)
+    at main (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/cli.ts:316:39)
+### governance-api
+  | 	/go/src/app/cmd/api/infrastructure/infrastructure.go:35
+  | github.com/raylsnetwork/rayls-sovereign-pnh-governance/cmd/api/app.Run
+  | 	/go/src/app/cmd/api/app/app.go:30
+  | github.com/raylsnetwork/rayls-sovereign-pnh-governance/cmd/api/app.init.func1
+  | 	/go/src/app/cmd/api/app/cmd.go:22
+  | github.com/spf13/cobra.(*Command).execute
+  | 	/go/pkg/mod/github.com/spf13/cobra@v1.8.1/command.go:985
+  | github.com/spf13/cobra.(*Command).ExecuteC
+  | 	/go/pkg/mod/github.com/spf13/cobra@v1.8.1/command.go:1117
+  | github.com/spf13/cobra.(*Command).Execute
+  | 	/go/pkg/mod/github.com/spf13/cobra@v1.8.1/command.go:1041
+  | github.com/raylsnetwork/rayls-sovereign-pnh-governance/cmd/api/app.Execute
+  | 	/go/src/app/cmd/api/app/cmd.go:36
+  | main.main
+  | 	/go/src/app/cmd/api/main.go:9
+  | runtime.main
+  | 	/usr/local/go/src/runtime/proc.go:290
+  | runtime.goexit
+  | 	/usr/local/go/src/runtime/asm_amd64.s:1771
+Wraps: (6) failed to connect to `user=governance database=governance`
+          └─ Wraps: (8) 172.19.0.6:5432 (postgres)
+            └─ Wraps: (9) failed SASL auth
+Error types: (1) *withstack.withStack (2) *fmt.wrapError (3) *fmt.wrapError (4) *withstack.WithStackError (5) *withstack.withStack (6) *pgconn.ConnectError (7) *errors.joinError (8) *pgconn.perDialConnectError (9) *fmt.wrapError (10) *pgconn.PgError
+### governance-listener
+  | 	/go/src/app/cmd/listener/infrastructure/infrastructure.go:41
+  | github.com/raylsnetwork/rayls-sovereign-pnh-governance/cmd/listener/app.Run
+  | 	/go/src/app/cmd/listener/app/app.go:30
+  | github.com/raylsnetwork/rayls-sovereign-pnh-governance/cmd/listener/app.init.func1
+  | 	/go/src/app/cmd/listener/app/cmd.go:24
+  | github.com/spf13/cobra.(*Command).execute
+  | 	/go/pkg/mod/github.com/spf13/cobra@v1.8.1/command.go:985
+  | github.com/spf13/cobra.(*Command).ExecuteC
+  | 	/go/pkg/mod/github.com/spf13/cobra@v1.8.1/command.go:1117
+  | github.com/spf13/cobra.(*Command).Execute
+  | 	/go/pkg/mod/github.com/spf13/cobra@v1.8.1/command.go:1041
+  | github.com/raylsnetwork/rayls-sovereign-pnh-governance/cmd/listener/app.Execute
+  | 	/go/src/app/cmd/listener/app/cmd.go:38
+  | main.main
+  | 	/go/src/app/cmd/listener/main.go:6
+  | runtime.main
+  | 	/usr/local/go/src/runtime/proc.go:290
+  | runtime.goexit
+  | 	/usr/local/go/src/runtime/asm_amd64.s:1771
+Wraps: (6) failed to connect to `user=governance database=governance`
+          └─ Wraps: (8) 172.19.0.6:5432 (postgres)
+            └─ Wraps: (9) failed SASL auth
+Error types: (1) *withstack.withStack (2) *fmt.wrapError (3) *fmt.wrapError (4) *withstack.WithStackError (5) *withstack.withStack (6) *pgconn.ConnectError (7) *errors.joinError (8) *pgconn.perDialConnectError (9) *fmt.wrapError (10) *pgconn.PgError
+### governance-flagger
+  | 	/go/src/app/cmd/flagger/infrastructure/infrastructure.go:34
+  | github.com/raylsnetwork/rayls-sovereign-pnh-governance/cmd/flagger/app.Run
+  | 	/go/src/app/cmd/flagger/app/app.go:29
+  | github.com/raylsnetwork/rayls-sovereign-pnh-governance/cmd/flagger/app.init.func1
+  | 	/go/src/app/cmd/flagger/app/cmd.go:24
+  | github.com/spf13/cobra.(*Command).execute
+  | 	/go/pkg/mod/github.com/spf13/cobra@v1.8.1/command.go:985
+  | github.com/spf13/cobra.(*Command).ExecuteC
+  | 	/go/pkg/mod/github.com/spf13/cobra@v1.8.1/command.go:1117
+  | github.com/spf13/cobra.(*Command).Execute
+  | 	/go/pkg/mod/github.com/spf13/cobra@v1.8.1/command.go:1041
+  | github.com/raylsnetwork/rayls-sovereign-pnh-governance/cmd/flagger/app.Execute
+  | 	/go/src/app/cmd/flagger/app/cmd.go:38
+  | main.main
+  | 	/go/src/app/cmd/flagger/main.go:6
+  | runtime.main
+  | 	/usr/local/go/src/runtime/proc.go:290
+  | runtime.goexit
+  | 	/usr/local/go/src/runtime/asm_amd64.s:1771
+Wraps: (6) failed to connect to `user=governance database=governance`
+          └─ Wraps: (8) 172.19.0.6:5432 (postgres)
+            └─ Wraps: (9) failed SASL auth
+Error types: (1) *withstack.withStack (2) *fmt.wrapError (3) *fmt.wrapError (4) *withstack.WithStackError (5) *withstack.withStack (6) *pgconn.ConnectError (7) *errors.joinError (8) *pgconn.perDialConnectError (9) *fmt.wrapError (10) *pgconn.PgError
