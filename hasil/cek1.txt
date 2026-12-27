@@ -1,0 +1,84 @@
+Sun Dec 27 11:53:11 UTC 2026
+2
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       6.5Gi       147Mi       143Mi       1.6Gi       1.3Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/loop4       32G   18G   12G  60% /workspaces
+NAME                                READY   STATUS    RESTARTS   AGE     IP            NODE             NOMINATED NODE   READINESS GATES
+besu-node1-0                        1/1     Running   0          11m     10.244.1.12   paladin-worker   <none>           <none>
+besu-node2-0                        1/1     Running   0          11m     10.244.1.11   paladin-worker   <none>           <none>
+besu-node3-0                        1/1     Running   0          11m     10.244.1.18   paladin-worker   <none>           <none>
+paladin-node1-0                     2/2     Running   0          5m35s   10.244.1.23   paladin-worker   <none>           <none>
+paladin-node2-0                     2/2     Running   0          5m36s   10.244.1.22   paladin-worker   <none>           <none>
+paladin-node3-0                     2/2     Running   0          6m1s    10.244.1.21   paladin-worker   <none>           <none>
+paladin-operator-5b9bf97868-kwn79   1/1     Running   0          11m     10.244.1.6    paladin-worker   <none>           <none>
+NAME                                                STATUS    DEPS   TRANSACTIONID                          CONTRACT                                     TXHASH                                                               FAILURE
+noto                                                Success   0/0    b87ffcdb-3a61-4ced-bf5c-1affa6006f55   0x5c3a1c520ea485d03c78dca214cf6d560ed28b76   0x0127459118f2dfb2c167ddb20f19dc566c25f36a48611968387b1461d53da122   
+noto-factory                                        Success   0/0    d6c948f3-15dd-4bc6-a52d-14d3ada2b2fc   0xdd1f017d427b38b9fe1625a97c105330238d0487   0x15f0161e880ab1a15f9b1fada5c0ec90ed99fed7f2703b12c1723298f84be927   
+noto-factory-proxy                                  Success   2/2    3de56a30-bd6a-4508-8674-42eb5f7a0999   0xc9df71002be58a02e55f874248c16344f8522266   0x048d77cf32d3fe9556c31948be484564f91ad1c648794d5025891f84909023e8   
+pente-factory                                       Success   0/0    911a7b24-9c8d-4871-ad41-abb107d0ccca   0x6428efc9a76abd4172730a1d43ce3b45735cec85   0x97609a4e34329b3daf2f609e402cbe44e5fc6e0f981b7ad4e1b237806913258d   
+pente-factory-proxy                                 Success   1/1    6267ee4b-fd74-460e-b4e0-805dd129f5e0   0xe0abfea2f625ad11948d44c214cd97ec7bf6b0cb   0x664cb7a96dba910916ec098333dc1843b3e7883078c989c6b05508b69484a5a0   
+registry                                            Success   0/0    3c2e47fe-a839-45ee-ab3d-9b9009081dcd   0xc13e1b635d8ffe9a6e49fb1d4d385dabafd1bf27   0x4b1f867873eff275d3438edbc1d9491536663444e924c5fa3995c7e631f704af   
+zeto-factory                                        Success   0/0    2314a488-3da4-4b58-81f3-5de52a28534e   0xaab22d5a99d3f4a9db5aaf95fe348eec4a8aad09   0x71d9188ec1e48ef1d009e8bcdb229c5491e04b8bf954c6ed8ad33a6acf1e427f   
+zeto-factory-proxy                                  Success   1/1    06fb0cd2-22e6-4e57-9a57-cd7b6af39f9f   0x56bc2a9ac9360c776dbe76982c2d6dfebef35c51   0xebbe6b57b976cc77a45abd52b5474073cee70cf16f619cbe0f58f3b6579ee123   
+zeto-g16-anon                                       Success   0/0    24e447a2-178b-48e9-ba59-9bf2e0033a4e   0x46d1dbaae6c08788741009a2a578b58d0087ec30   0x8980f2dbe573584ea798b218292fbff941efb1a0ab9052f6df154866fab5f279   
+zeto-g16-anon-batch                                 Success   0/0    412f2c0c-604e-4e9c-aaf7-916fe8d7015e   0x71bac3d5bf70529c1b4f64888f053d12ff7fa57a   0x7f74a0a0c1cdac403eaf1062cc7b595dd41c508b681a6ae44c4b062182189efc   
+zeto-g16-anon-enc                                   Success   0/0    b9c75553-6b33-4e8e-9861-e76418c7ff16   0xeacadff0dc1c1d71b89d5451c80fbbcf5a6a00d3   0x221d5ad12f2cad8d3b4c00ca0c61ef72ae8299ed64b4283df5367df8f550ff46   
+zeto-g16-anon-enc-batch                             Success   0/0    0b99d378-1a3a-4f84-a416-034b5d0ccea2   0xffb4f3da94a419a91998a1106286fba0a6012a09   0xd40fa93056019235dd3766563c95f0477a37cc25234086e24dce72c22739fae6   
+zeto-g16-anon-nullifier-kyc-transfer                Success   0/0    577bdda4-b56b-405b-a457-a04757d0cb87   0x4a99e4292580c579944dcef8b06a0b6ef74c0fd7   0x4f13b40dbb6ea26e619a1daf7e4c8b66b5275a72e8f3d5106513479907a1765a   
+zeto-g16-anon-nullifier-kyc-transfer-batch          Success   0/0    8913a8f1-dfe2-4855-a07a-4328d81c3b01   0xd754b4121c4390456cf308dfaeca8ae4557229b8   0x209a5f0d6558ee4c6634c9fcb33162e2e42c5881198a898be86846b167151f4f   
+zeto-g16-anon-nullifier-kyc-transfer-locked         Success   0/0    d7a8fc86-2b20-4969-9d7a-96046b1fc50a   0xe00c60ebc88a2fc54c88c5dde87116e70119088a   0xfe93eb8eb0438767ce0e8178f2907b8e405a6138857c582e1ca3550f717966e4   
+zeto-g16-anon-nullifier-kyc-transfer-locked-batch   Success   0/0    574ec9d9-4c70-44e2-953d-11c117e365ba   0x805d7c90ddfdff6ae39d6f063ce8486bd89888cf   0x7773c830e0ee621b463b331e2c83c0975f3fd3d8ea8bf27c616625d454bf74ec   
+zeto-g16-anon-nullifier-transfer                    Success   0/0    27b65315-724a-49b8-aa32-f9c3ed58c362   0xc543289242625795d010cc8df18cd63e359876e1   0xfcfe6b18922d96e12d96b9406a8a2d5df2df3545b19bb1587625fcbcd88a5dcc   
+zeto-g16-anon-nullifier-transfer-batch              Success   0/0    57c3d527-4c19-4f75-bf82-8c2c0a4d5d99   0x4cb167818beda8d9745c73a332824c794b617d81   0x826c7354fa8f7d6c22557403101d39328e69a75773fe21eb618409ab87c35ee4   
+zeto-g16-deposit                                    Success   0/0    70ef7aa1-9d3c-4b79-b978-8b4cfd631454   0x1b773ea1a31acbf3dd5e3f73b4fe11d3522a0739   0x7f211665105f0a194b02fb60492f6ea0c934b822503bfe2595406472d0c59e63   
+zeto-g16-withdraw                                   Success   0/0    6425aaa3-2192-44cd-bd4a-32ab0cf247b3   0x915e45db0a64c90ac16469281757c100760b2cd4   0x51ff2811d8435e25a911cc1317b7e645962606c199bc009a1a9c9e0f69189f19   
+zeto-g16-withdraw-batch                             Success   0/0    3e0112ef-4be5-4cde-915e-0f5e6394613b   0xb499aaa32d92b5ab7f608b4c32a6d9917d63b2af   0x9e903ab19b6418e96678bc86ee03aa69b9290f8400c5719aa31b681bfb4fa26d   
+zeto-g16-withdraw-nullifier                         Success   0/0    6a77ebd3-0f97-4e32-95ea-f6c1cab82e3f   0xc9e71c3040c57139d4382e96954828eb08c32d9f   0x7c63ea3fe28389072b93bfe66968c081b90463811c6da14452ab557d5b9f94bd   
+zeto-g16-withdraw-nullifier-batch                   Success   0/0    082753e4-581d-470f-99d1-145c364e99eb   0x9f319b38b847f8092e2b3a496f8a78d505abcc8b   0xda03fbd391dc092e3dd4331e8ea9f22c47c8082071af14a334ac1ac010bdf858   
+zeto-impl-anon                                      Success   0/0    f77519ce-3e47-4d6f-998c-0b2e151176dc   0x1bdbd400ad4dfd07a11c1c6c3899719946e39fc7   0xb8f7bca96ac0c64eca27b99e40d81f8d734a3569bf39a95728e50bd3cebf68a5   
+zeto-impl-anon-enc                                  Success   0/0    6da2b0ec-7740-4cf4-bbca-1458066e002d   0x789ca0affd7a96e70f98906fc9a234716f75fd58   0xec3a6a0c3194807f914ed8c7e29e62e1453fd4efae3450e6d168aa938ced3db2   
+zeto-impl-anon-nullifier                            Success   3/3    fc7712f2-c74f-4763-91a1-8d6be6235434   0x4d6334508941a092772a81a0e58d07e23ff76901   0x1eeb09ea16d3467ceda7fc64f9ab11882cffc6e5b5a6cffccf521f2aa45fe7e5   
+zeto-impl-anon-nullifier-kyc                        Success   3/3    5702af6b-6f24-4de6-84ef-1d3e93ecaefb   0x22053efba04f1272cbc4493d59c08cb81b7488ce   0xcb3cf00594b03e862b71184269f2f1124d2dda537616ee4975bcd85acbc27ec9   
+zeto-poseidon-unit2l                                Success   0/0    0d4ed745-1e17-4fa1-928e-df43d5f8190c   0x1a04bb8e39d752880827688ed8da21c3a38468df   0xe7f56f3445f1596c75cfbb2580b4038c41ab4d1fd35e4a753467630eb8422975   
+zeto-poseidon-unit3l                                Success   0/0    239143aa-4d11-4a74-9779-f0d784db3678   0x214b8d74431a07e2f33e211773210f56c2f29609   0x10d7ab2369c0c72629f29145b7822002d7f5384190e8774399b1924e80d08c44   
+zeto-smt-lib                                        Success   0/0    a7f819a4-b584-4b2d-a991-53e5201ec6b1   0x37ad4c55d992e4a55dc585e99746a68eb933be57   0xc18b116c5b0bf14faa1cb4d38545c947f53bffd22861b1af522973d18840a6b6   
+NAME    PUBLISHED
+node1   2
+node2   2
+node3   2
+NAME        	NAMESPACE   	REVISION	UPDATED                                	STATUS  	CHART                     	APP VERSION
+cert-manager	cert-manager	1       	2026-12-27 11:40:33.983960748 +0000 UTC	deployed	cert-manager-v1.16.1      	v1.16.1    
+paladin     	paladin     	1       	2026-12-27 11:41:37.354456135 +0000 UTC	deployed	paladin-operator-1.0.0    	v1.0.0     
+paladin-crds	default     	1       	2026-12-27 11:40:31.556959379 +0000 UTC	deployed	paladin-operator-crd-1.0.0	v1.0.0     
+5m58s       Normal    Started                 pod/paladin-node2-0                          Started container paladin
+5m57s       Normal    Pulling                 pod/paladin-node3-0                          Pulling image "docker.io/lfdecentralizedtrust/paladin:v1.0.0"
+5m56s       Normal    Started                 pod/paladin-node3-0                          Started container paladin
+5m56s       Normal    Created                 pod/paladin-node3-0                          Created container: paladin
+5m56s       Normal    Pulled                  pod/paladin-node3-0                          Successfully pulled image "docker.io/lfdecentralizedtrust/paladin:v1.0.0" in 1.409s (1.409s including waiting). Image size: 834444040 bytes.
+5m49s       Warning   Unhealthy               pod/paladin-node3-0                          Readiness probe failed: dial tcp 10.244.1.21:8548: connect: connection refused
+5m49s       Normal    Killing                 pod/paladin-node2-0                          Stopping container paladin
+5m49s       Normal    Killing                 pod/paladin-node2-0                          Stopping container postgres
+5m49s       Normal    SuccessfulDelete        statefulset/paladin-node2                    delete Pod paladin-node2-0 in StatefulSet paladin-node2 successful
+5m48s       Normal    Killing                 pod/paladin-node1-0                          Stopping container postgres
+5m48s       Normal    Killing                 pod/paladin-node1-0                          Stopping container paladin
+5m48s       Normal    SuccessfulDelete        statefulset/paladin-node1                    delete Pod paladin-node1-0 in StatefulSet paladin-node1 successful
+5m38s       Normal    NoPods                  poddisruptionbudget/paladin-node2            No matching pods found
+5m38s       Normal    SuccessfulCreate        statefulset/paladin-node2                    create Pod paladin-node2-0 in StatefulSet paladin-node2 successful
+5m37s       Normal    SuccessfulCreate        statefulset/paladin-node1                    create Pod paladin-node1-0 in StatefulSet paladin-node1 successful
+5m37s       Normal    Started                 pod/paladin-node2-0                          Started container postgres
+5m37s       Normal    Created                 pod/paladin-node2-0                          Created container: postgres
+5m37s       Normal    Pulled                  pod/paladin-node2-0                          Container image "postgres:17.6" already present on machine
+5m37s       Normal    NoPods                  poddisruptionbudget/paladin-node1            No matching pods found
+5m36s       Normal    Pulled                  pod/paladin-node1-0                          Container image "postgres:17.6" already present on machine
+5m36s       Normal    Started                 pod/paladin-node1-0                          Started container postgres
+5m36s       Normal    Created                 pod/paladin-node1-0                          Created container: postgres
+5m32s       Normal    Pulling                 pod/paladin-node2-0                          Pulling image "docker.io/lfdecentralizedtrust/paladin:v1.0.0"
+5m31s       Normal    Pulling                 pod/paladin-node1-0                          Pulling image "docker.io/lfdecentralizedtrust/paladin:v1.0.0"
+5m30s       Normal    Started                 pod/paladin-node2-0                          Started container paladin
+5m30s       Normal    Pulled                  pod/paladin-node2-0                          Successfully pulled image "docker.io/lfdecentralizedtrust/paladin:v1.0.0" in 1.303s (1.303s including waiting). Image size: 834444040 bytes.
+5m30s       Normal    Created                 pod/paladin-node2-0                          Created container: paladin
+5m29s       Normal    Pulled                  pod/paladin-node1-0                          Successfully pulled image "docker.io/lfdecentralizedtrust/paladin:v1.0.0" in 1.367s (2.236s including waiting). Image size: 834444040 bytes.
+5m29s       Normal    Started                 pod/paladin-node1-0                          Started container paladin
+5m29s       Normal    Created                 pod/paladin-node1-0                          Created container: paladin
