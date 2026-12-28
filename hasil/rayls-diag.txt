@@ -1,0 +1,77 @@
+]633;E;date;e98e4149-1602-41d5-ac7e-a671c46caf36]633;CMon Dec 28 01:02:11 UTC 2026
+PN A blok 7214 nonce 178 pending 180
+PN B blok 7174 nonce 177 pending 177
+PN C blok 7161 nonce 177 pending 177
+PN A blok 7214 nonce 178 pending 180
+PN B blok 7174 nonce 177 pending 177
+PN C blok 7161 nonce 177 pending 177
+SERVICE               STATUS
+audit-explorer        Up 45 minutes
+certs-init            Exited (0) 14 minutes ago
+contracts             Up 34 minutes (healthy)
+governance-api        Restarting (0) 1 second ago
+governance-flagger    Restarting (0) 2 seconds ago
+governance-listener   Restarting (0) 3 seconds ago
+kos-a                 Up 37 seconds
+kos-b                 Up 37 seconds
+kos-c                 Up 38 seconds
+nats                  Up 45 minutes (healthy)
+postgres              Up 45 minutes (healthy)
+privacy-node-a        Up 45 minutes (healthy)
+privacy-node-a-init   Exited (0) 14 minutes ago
+privacy-node-b        Up 45 minutes (healthy)
+privacy-node-b-init   Exited (0) 14 minutes ago
+privacy-node-c        Up 45 minutes (healthy)
+privacy-node-c-init   Exited (0) 14 minutes ago
+private-network-hub   Up 45 minutes (healthy)
+proofs-api            Up 45 minutes (healthy)
+public-chain          Up 45 minutes (healthy)
+public-chain-init     Exited (0) 14 minutes ago
+pubrelayer-a          Up 45 minutes
+pubrelayer-b          Up 45 minutes
+pubrelayer-c          Up 45 minutes
+relayer-a             Up 3 minutes
+relayer-b             Up 3 minutes
+relayer-c             Up 3 minutes
+### privacy-node-a
+privacy-node-a-1  | [2m2026-12-28T01:02:49.768918Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m205 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m205 [3mthreshold[0m[2m=[0m100
+privacy-node-a-1  | [2m2026-12-28T01:02:50.270188Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m205 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m205 [3mthreshold[0m[2m=[0m100
+privacy-node-a-1  | [2m2026-12-28T01:02:50.771737Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m205 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m205 [3mthreshold[0m[2m=[0m100
+privacy-node-a-1  | [2m2026-12-28T01:02:51.272175Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m205 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m205 [3mthreshold[0m[2m=[0m100
+privacy-node-a-1  | [2m2026-12-28T01:02:51.773173Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m205 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m205 [3mthreshold[0m[2m=[0m100
+privacy-node-a-1  | [2m2026-12-28T01:02:52.274569Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m205 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m205 [3mthreshold[0m[2m=[0m100
+### privacy-node-b
+privacy-node-b-1  | [2m2026-12-28T01:02:50.070659Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m207 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m207 [3mthreshold[0m[2m=[0m100
+privacy-node-b-1  | [2m2026-12-28T01:02:50.571987Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m207 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m207 [3mthreshold[0m[2m=[0m100
+privacy-node-b-1  | [2m2026-12-28T01:02:51.073081Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m207 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m207 [3mthreshold[0m[2m=[0m100
+privacy-node-b-1  | [2m2026-12-28T01:02:51.573972Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m207 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m207 [3mthreshold[0m[2m=[0m100
+privacy-node-b-1  | [2m2026-12-28T01:02:52.075188Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m207 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m207 [3mthreshold[0m[2m=[0m100
+privacy-node-b-1  | [2m2026-12-28T01:02:52.576099Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m207 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m207 [3mthreshold[0m[2m=[0m100
+### privacy-node-c
+privacy-node-c-1  | [2m2026-12-28T01:02:49.880666Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m219 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m219 [3mthreshold[0m[2m=[0m100
+privacy-node-c-1  | [2m2026-12-28T01:02:50.381485Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m219 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m219 [3mthreshold[0m[2m=[0m100
+privacy-node-c-1  | [2m2026-12-28T01:02:50.883263Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m219 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m219 [3mthreshold[0m[2m=[0m100
+privacy-node-c-1  | [2m2026-12-28T01:02:51.384937Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m219 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m219 [3mthreshold[0m[2m=[0m100
+privacy-node-c-1  | [2m2026-12-28T01:02:51.886592Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m219 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m219 [3mthreshold[0m[2m=[0m100
+privacy-node-c-1  | [2m2026-12-28T01:02:52.387513Z[0m [33m WARN[0m Execution lagging behind consensus, delaying proposal [3mconsensus_round[0m[2m=[0m219 [3mexecution_round[0m[2m=[0m0 [3mlag[0m[2m=[0m219 [3mthreshold[0m[2m=[0m100
+### pubrelayer-a
+pubrelayer-a-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:145 INFO Starting Private Generator Service... | 
+pubrelayer-a-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:150 INFO Starting Deployer Service... | 
+pubrelayer-a-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:155 INFO Starting publicchain Result Router... | 
+pubrelayer-a-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:160 INFO Starting privatechain Result Router... | 
+pubrelayer-a-1  | 00:18:11 2026-12-28 app/resultrouter/router.go:93 INFO resultrouter started |  identity="privatechain" 
+pubrelayer-a-1  | 00:18:11 2026-12-28 app/resultrouter/router.go:93 INFO resultrouter started |  identity="publicchain" 
+### pubrelayer-b
+pubrelayer-b-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:145 INFO Starting Private Generator Service... | 
+pubrelayer-b-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:150 INFO Starting Deployer Service... | 
+pubrelayer-b-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:155 INFO Starting publicchain Result Router... | 
+pubrelayer-b-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:160 INFO Starting privatechain Result Router... | 
+pubrelayer-b-1  | 00:18:11 2026-12-28 app/resultrouter/router.go:93 INFO resultrouter started |  identity="privatechain" 
+pubrelayer-b-1  | 00:18:11 2026-12-28 app/resultrouter/router.go:93 INFO resultrouter started |  identity="publicchain" 
+### pubrelayer-c
+pubrelayer-c-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:145 INFO Starting Private Generator Service... | 
+pubrelayer-c-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:150 INFO Starting Deployer Service... | 
+pubrelayer-c-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:155 INFO Starting publicchain Result Router... | 
+pubrelayer-c-1  | 00:18:11 2026-12-28 app/public-relayer/app/public-relayer.go:160 INFO Starting privatechain Result Router... | 
+pubrelayer-c-1  | 00:18:11 2026-12-28 app/resultrouter/router.go:93 INFO resultrouter started |  identity="privatechain" 
+pubrelayer-c-1  | 00:18:11 2026-12-28 app/resultrouter/router.go:93 INFO resultrouter started |  identity="publicchain" 
