@@ -1,0 +1,115 @@
+Waktu (UTC): 2026-12-28T01:11:36Z
+== 1/4 pasang ulang
+Rayls CLI v2.1.0
+SERVICE               STATUS
+audit-explorer        Restarting (1) Less than a second ago
+certs-init            Exited (0) 4 minutes ago
+contracts             Up 4 minutes (healthy)
+governance-api        Restarting (0) 1 second ago
+governance-flagger    Up Less than a second
+governance-listener   Restarting (0) 1 second ago
+kos-a                 Up 7 seconds
+kos-b                 Up 9 seconds
+kos-c                 Up 7 seconds
+nats                  Up 4 minutes (healthy)
+postgres              Up 4 minutes (healthy)
+privacy-node-a        Up 4 minutes (healthy)
+privacy-node-a-init   Exited (0) 4 minutes ago
+privacy-node-b        Up 4 minutes (healthy)
+privacy-node-b-init   Exited (0) 4 minutes ago
+privacy-node-c        Up 4 minutes (healthy)
+privacy-node-c-init   Exited (0) 4 minutes ago
+private-network-hub   Up 4 minutes (healthy)
+proofs-api            Up 4 minutes (healthy)
+public-chain          Up 4 minutes (healthy)
+public-chain-init     Exited (0) 4 minutes ago
+pubrelayer-a          Up 1 second
+pubrelayer-b          Up 2 seconds
+pubrelayer-c          Up 1 second
+relayer-a             Up 3 seconds
+relayer-b             Up 6 seconds
+relayer-c             Up 5 seconds
+== 2/4 cek chain membuat blok
+awal  {"A":489,"B":484,"C":495,"HUB":282}
+20 dtk {"A":523,"B":516,"C":532,"HUB":302}
+== 3/4 token dan pembayaran
+pengirim=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 penerima=0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+### tokens:enygma:deploy --pn A --name UJI --symbol UJI
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           1.98s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    2.01s
+
+Deploying ProductionEnygmaToken token on A...
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25hToken Deployed At Address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+Stored TOKEN_UJI_ADDRESS=0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057 in /parfin/rayls-privacy-contracts/.env
+Next step — register the token:
+npx hardhat tokens:register --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+### tokens:register --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.48s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.55s
+
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25h i [01:25:36] ✅ Token successfully registered on TokenRegistry!
+ i [01:25:36] 📄 Transaction Hash: 0xe9da70f0a580f75d323428c2e1932c550fcdb5d0b967d0e3b3928b1104982df2
+ i [01:25:36] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [01:25:36] 📛 Token Name: UJI
+ i [01:25:36] 🔤 Token Symbol: UJI
+ i [01:25:36] 📊 Token Standard: enygma (4)
+ i [01:25:36] ✅ Token Exists: true
+### tokens:approve-last-hub
+An unexpected error occurred:
+
+TypeError: Cannot read properties of undefined (reading 'symbol')
+    at SimpleTaskDefinition.approveLastHubToken [as action] (/parfin/rayls-privacy-contracts/hardhat/tasks/tokens/approveLastToken.ts:39:65)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
+    at async Environment.run (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14)
+    at async main (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/cli.ts:325:7)
+### tokens:enygma:mint --pn A --symbol UJI --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --amount 1000003
+[?25l[1G-Error during mint: execution reverted (unknown custom error) (action="estimateGas", data="0x44c58c43000000000000000000000000ab7b4c595d3ce8c85e16da86630f2fc223b050570000000000000000000000000000000000000000000000000000000000000001", reason=null, transaction={ "data": "0x40c10f19000000000000000000000000f39fd6e51aad88f6f4ce6ab8827279cfffb9226600000000000000000000000000000000000000000000d3c24570f108972c0000", "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "to": "0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057" }, invocation=null, revert=null, code=CALL_EXCEPTION, version=6.17.0)
+[1G[?25h
+blok sebelum kirim: {"A":794,"B":797,"C":805,"HUB":463}
+### tokens:enygma:send-cross --symbol UJI --pnorigin A --pndest B --to 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 --amount 424217
+Setting up signer...
+Fetching token...
+Error: Invalid destinationChainId for "B".
+[1G[?25h
+### tokens:enygma:get-balance --symbol UJI --pn B --address 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+Getting infos... 🔎
+[?25lAn unexpected error occurred:
+
+Error: could not decode result data (value="0x", info={ "method": "decimals", "signature": "decimals()" }, code=BAD_DATA, version=6.17.0)
+    at makeError (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:698:21)
+    at assert (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:719:25)
+    at Interface.decodeFunctionResult (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/abi/interface.ts:916:15)
+    at staticCallResult (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:346:35)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async staticCall (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:303:24)
+    at async Proxy.decimals (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:351:41)
+    at async SimpleTaskDefinition.action (/parfin/rayls-privacy-contracts/hardhat/tasks/tokens/enygma/getEnygmaBalance.ts:23:26)
+    at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
+    at async Environment.run (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14) {
+  code: 'BAD_DATA',
+  value: '0x',
+  info: { method: 'decimals', signature: 'decimals()' },
+  shortMessage: 'could not decode result data'
+}
+### tokens:enygma:get-balance --symbol UJI --pn A --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Getting infos... 🔎
+[?25l[1G-[1G[?25hbalance: 0.0
+== 4/4 cari nilai dan alamat di tiap chain (sejak sebelum kirim)
+chain HUB: blok 464-623, 24 transaksi | nilai 424217=tidak, alamat penerima=tidak, alamat pengirim=ADA
+chain C: blok 806-1088, 0 transaksi | nilai 424217=tidak, alamat penerima=tidak, alamat pengirim=tidak
+chain B: blok 798-1081, 0 transaksi | nilai 424217=tidak, alamat penerima=tidak, alamat pengirim=tidak
+chain A: blok 795-1074, 0 transaksi | nilai 424217=tidak, alamat penerima=tidak, alamat pengirim=tidak
+Selesai (UTC): 2026-12-28T01:30:41Z
