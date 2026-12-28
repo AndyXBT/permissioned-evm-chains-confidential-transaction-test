@@ -1,71 +1,67 @@
-Waktu (UTC): 2026-12-28T01:11:36Z
-== 1/4 pasang ulang
+Waktu (UTC): 2026-12-28T01:42:23Z
+== 1/4 cek stack yang ada
+awal  {"A":2300,"B":2294,"C":2311,"HUB":1327}
+20 dtk {"A":2333,"B":2333,"C":2347,"HUB":1348}
 Rayls CLI v2.1.0
-SERVICE               STATUS
-audit-explorer        Restarting (1) Less than a second ago
-certs-init            Exited (0) 4 minutes ago
-contracts             Up 4 minutes (healthy)
-governance-api        Restarting (0) 1 second ago
-governance-flagger    Up Less than a second
-governance-listener   Restarting (0) 1 second ago
-kos-a                 Up 7 seconds
-kos-b                 Up 9 seconds
-kos-c                 Up 7 seconds
-nats                  Up 4 minutes (healthy)
-postgres              Up 4 minutes (healthy)
-privacy-node-a        Up 4 minutes (healthy)
-privacy-node-a-init   Exited (0) 4 minutes ago
-privacy-node-b        Up 4 minutes (healthy)
-privacy-node-b-init   Exited (0) 4 minutes ago
-privacy-node-c        Up 4 minutes (healthy)
-privacy-node-c-init   Exited (0) 4 minutes ago
-private-network-hub   Up 4 minutes (healthy)
-proofs-api            Up 4 minutes (healthy)
-public-chain          Up 4 minutes (healthy)
-public-chain-init     Exited (0) 4 minutes ago
-pubrelayer-a          Up 1 second
-pubrelayer-b          Up 2 seconds
-pubrelayer-c          Up 1 second
-relayer-a             Up 3 seconds
-relayer-b             Up 6 seconds
-relayer-c             Up 5 seconds
-== 2/4 cek chain membuat blok
-awal  {"A":489,"B":484,"C":495,"HUB":282}
-20 dtk {"A":523,"B":516,"C":532,"HUB":302}
+chain id: -e PRIVACY_NODE_A_CHAIN_ID=12345 -e PRIVACY_NODE_B_CHAIN_ID=12346 -e PRIVACY_NODE_C_CHAIN_ID=12347 
 == 3/4 token dan pembayaran
 pengirim=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 penerima=0x70997970C51812dc3A010C7d01b50e0d17dc79C8
-### tokens:enygma:deploy --pn A --name UJI --symbol UJI
+### tokens:enygma:deploy --pn A --name U0142 --symbol U0142
 🔨 Running forge build...
 
 ⏱️  Compilation Timing Summary:
-   1. Forge build:           1.98s (no changes)
+   1. Forge build:           0.80s (no changes)
    2. Artifact conversion:   skipped (cached)
    3. TypeChain generation:  skipped (cached)
    ────────────────────────────────────
-   Total:                    2.01s
+   Total:                    0.84s
 
 Deploying ProductionEnygmaToken token on A...
-[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25hToken Deployed At Address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
-Stored TOKEN_UJI_ADDRESS=0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057 in /parfin/rayls-privacy-contracts/.env
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25hToken Deployed At Address 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
+Stored TOKEN_U0142_ADDRESS=0x045857BDEAE7C1c7252d611eB24eB55564198b4C in /parfin/rayls-privacy-contracts/.env
 Next step — register the token:
-npx hardhat tokens:register --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
-### tokens:register --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+npx hardhat tokens:register --pn A --token-address 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
+### tokens:register --pn A --token-address 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
 🔨 Running forge build...
 
 ⏱️  Compilation Timing Summary:
-   1. Forge build:           0.48s (no changes)
+   1. Forge build:           0.35s (no changes)
    2. Artifact conversion:   skipped (cached)
    3. TypeChain generation:  skipped (cached)
    ────────────────────────────────────
-   Total:                    0.55s
+   Total:                    0.38s
 
-[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25h i [01:25:36] ✅ Token successfully registered on TokenRegistry!
- i [01:25:36] 📄 Transaction Hash: 0xe9da70f0a580f75d323428c2e1932c550fcdb5d0b967d0e3b3928b1104982df2
- i [01:25:36] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
- i [01:25:36] 📛 Token Name: UJI
- i [01:25:36] 🔤 Token Symbol: UJI
- i [01:25:36] 📊 Token Standard: enygma (4)
- i [01:25:36] ✅ Token Exists: true
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25h i [01:43:00] ✅ Token successfully registered on TokenRegistry!
+ i [01:43:00] 📄 Transaction Hash: 0xf2e6bfc0c98613ab7627b3c0ce873093f7e5b098e6ac58c854281b3f4f76c0d6
+ i [01:43:00] 🏪 Private Address: 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
+ i [01:43:00] 📛 Token Name: U0142
+ i [01:43:00] 🔤 Token Symbol: U0142
+ i [01:43:00] 📊 Token Standard: enygma (4)
+ i [01:43:00] ✅ Token Exists: true
+### tokens:approve-last-pn --pn A
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.39s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.42s
+
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25h i [01:43:24] ✅ Last token successfully approved (set to AUTHORIZED)!
+ i [01:43:24] 📄 Transaction Hash: 0x1a8eb43c1243ff65e3e27bdf33bfab4063c55a1120036c884a1b841f44715199
+ i [01:43:24] 🏪 Private Address: 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
+ i [01:43:24] 📛 Token Name: U0142 (U0142)
+ i [01:43:24] 📊 Status Change: WAITING_APPROVAL → AUTHORIZED
+ i [01:43:24] 🔢 Token Index: 1 (last of 2 tokens)
+ i [01:43:24] 
+ i [01:43:24] 🚀 Token is now AUTHORIZED on the Privacy Node.
+ i [01:43:24] ℹ️  Nothing is cross-chain yet — no hub or public-chain action is triggered automatically.
+ i [01:43:24] 📋 Next, depending on the use case (the two paths are independent — pick either or both):
+ i [01:43:24]    • Private cross-chain (PN <-> PNH): `submitTokenToHub`, then the PNH operator approves via `tokens:approve-hub`.
+ i [01:43:24]      $ npx hardhat submitTokenToHub --pn A --token-address 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
+ i [01:43:24]    • Public-chain bridging: `submitTokenToPublicChain`, then the relayer deploys on the public chain.
+ i [01:43:24]      $ npx hardhat submitTokenToPublicChain --pn A --token-address 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
 ### tokens:approve-last-hub
 An unexpected error occurred:
 
@@ -75,41 +71,23 @@ TypeError: Cannot read properties of undefined (reading 'symbol')
     at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
     at async Environment.run (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14)
     at async main (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/cli.ts:325:7)
-### tokens:enygma:mint --pn A --symbol UJI --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --amount 1000003
-[?25l[1G-Error during mint: execution reverted (unknown custom error) (action="estimateGas", data="0x44c58c43000000000000000000000000ab7b4c595d3ce8c85e16da86630f2fc223b050570000000000000000000000000000000000000000000000000000000000000001", reason=null, transaction={ "data": "0x40c10f19000000000000000000000000f39fd6e51aad88f6f4ce6ab8827279cfffb9226600000000000000000000000000000000000000000000d3c24570f108972c0000", "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "to": "0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057" }, invocation=null, revert=null, code=CALL_EXCEPTION, version=6.17.0)
+### tokens:enygma:mint --pn A --symbol U0142 --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --amount 1000003
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/Minted 1000003 (1000003000000000000000000 base units) of token U0142 to address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
 [1G[?25h
-blok sebelum kirim: {"A":794,"B":797,"C":805,"HUB":463}
-### tokens:enygma:send-cross --symbol UJI --pnorigin A --pndest B --to 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 --amount 424217
+blok sebelum kirim: {"A":2667,"B":2683,"C":2695,"HUB":1548}
+### tokens:enygma:send-cross --symbol U0142 --pnorigin A --pndest B --to 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 --amount 424217
 Setting up signer...
 Fetching token...
-Error: Invalid destinationChainId for "B".
+Transaction details:
+  pnorigin: A
+  destinations: [ '0x70997970C51812dc3A010C7d01b50e0d17dc79C8' ]
+  amounts: [ 424217000000000000000000n ]
+  chainIds: [ 12346 ]
+  callables: [ [] ]
+Checking balance...
+Signer address: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Signer balance: 1000003.0
+Sending transaction...
+[?25lError: execution reverted (unknown custom error) (action="estimateGas", data="0x970ad4f7", reason=null, transaction={ "data": "0x8a3c70f0000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000140000000000000000000000000000000000000000000000000000000000000000100000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c800000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000059d4d982ae019cc400000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000303a000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000", "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "to": "0x045857BDEAE7C1c7252d611eB24eB55564198b4C" }, invocation=null, revert=null, code=CALL_EXCEPTION, version=6.17.0)
 [1G[?25h
-### tokens:enygma:get-balance --symbol UJI --pn B --address 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
-Getting infos... 🔎
-[?25lAn unexpected error occurred:
-
-Error: could not decode result data (value="0x", info={ "method": "decimals", "signature": "decimals()" }, code=BAD_DATA, version=6.17.0)
-    at makeError (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:698:21)
-    at assert (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:719:25)
-    at Interface.decodeFunctionResult (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/abi/interface.ts:916:15)
-    at staticCallResult (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:346:35)
-    at processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async staticCall (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:303:24)
-    at async Proxy.decimals (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:351:41)
-    at async SimpleTaskDefinition.action (/parfin/rayls-privacy-contracts/hardhat/tasks/tokens/enygma/getEnygmaBalance.ts:23:26)
-    at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
-    at async Environment.run (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14) {
-  code: 'BAD_DATA',
-  value: '0x',
-  info: { method: 'decimals', signature: 'decimals()' },
-  shortMessage: 'could not decode result data'
-}
-### tokens:enygma:get-balance --symbol UJI --pn A --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
-Getting infos... 🔎
-[?25l[1G-[1G[?25hbalance: 0.0
-== 4/4 cari nilai dan alamat di tiap chain (sejak sebelum kirim)
-chain HUB: blok 464-623, 24 transaksi | nilai 424217=tidak, alamat penerima=tidak, alamat pengirim=ADA
-chain C: blok 806-1088, 0 transaksi | nilai 424217=tidak, alamat penerima=tidak, alamat pengirim=tidak
-chain B: blok 798-1081, 0 transaksi | nilai 424217=tidak, alamat penerima=tidak, alamat pengirim=tidak
-chain A: blok 795-1074, 0 transaksi | nilai 424217=tidak, alamat penerima=tidak, alamat pengirim=tidak
-Selesai (UTC): 2026-12-28T01:30:41Z
+BERHENTI: kirim gagal, pencarian tidak dijalankan
