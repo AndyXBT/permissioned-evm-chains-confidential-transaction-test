@@ -1,4 +1,4 @@
-// Uji 1: pembayaran privat Noto di Paladin v1.0.0. Siapa bisa membaca apa?
+// Noto: the notary and Bank A share node1, node3 is not involved.
 const { default: PaladinClient, NotoFactory } = require("@lfdecentralizedtrust/paladin-sdk");
 const fs = require("fs");
 
@@ -24,36 +24,35 @@ async function main() {
   const c1 = new PaladinClient({ url: URLS.node1 });
   const c2 = new PaladinClient({ url: URLS.node2 });
   const [notary] = c1.getVerifiers(`notary-${run}@node1`);
-  const c3 = new PaladinClient({ url: URLS.node3 });
-  const [bankA] = c2.getVerifiers(`bankA-${run}@node2`);
-  const [bankB] = c3.getVerifiers(`bankB-${run}@node3`);
+  const [bankA] = c1.getVerifiers(`bankA-${run}@node1`);
+  const [bankB] = c2.getVerifiers(`bankB-${run}@node2`);
 
-  log("Waktu (UTC):", new Date().toISOString());
-  log("Peran: notary di node1 (bukan pengirim atau penerima), Bank A di node2, Bank B di node3");
+  log("Time (UTC):", new Date().toISOString());
+  log("Roles: notary and Bank A on node1, Bank B on node2, node3 not involved");
 
   const token = await new NotoFactory(c1, "noto")
-    .newNoto(notary, { name: "UJI", symbol: "UJI", notary, notaryMode: "basic" })
+    .newNoto(notary, { name: "DEMO", symbol: "DEMO", notary, notaryMode: "basic" })
     .waitForDeploy(WAIT);
-  if (!token) throw new Error("deploy gagal");
-  log("Kontrak token:", token.address);
+  if (!token) throw new Error("deploy failed");
+  log("Token contract:", token.address);
 
   const mint = await token.mint(notary, { to: bankA, amount: MINT, data: "0x" }).waitForReceipt(WAIT);
-  if (!mint?.success) throw new Error("mint gagal: " + JSON.stringify(mint));
-  log("Mint", MINT, "ke Bank A, tx:", mint.transactionHash);
+  if (!mint?.success) throw new Error("mint failed: " + JSON.stringify(mint));
+  log("Mint", MINT, "to Bank A, tx:", mint.transactionHash);
 
-  const pay = await token.using(c2).transfer(bankA, { to: bankB, amount: PAY, data: "0x" }).waitForReceipt(WAIT);
-  if (!pay?.success) throw new Error("transfer gagal: " + JSON.stringify(pay));
+  const pay = await token.transfer(bankA, { to: bankB, amount: PAY, data: "0x" }).waitForReceipt(WAIT);
+  if (!pay?.success) throw new Error("transfer failed: " + JSON.stringify(pay));
   log("Transfer", PAY, "Bank A -> Bank B, id:", pay.id, "tx:", pay.transactionHash);
   await new Promise((r) => setTimeout(r, 15000));
 
   const addr = {
-    bankA: await rpc(URLS.node2, "ptx_resolveVerifier", [bankA.lookup, "ecdsa:secp256k1", "eth_address"]),
-    bankB: await rpc(URLS.node3, "ptx_resolveVerifier", [bankB.lookup, "ecdsa:secp256k1", "eth_address"]),
+    bankA: await rpc(URLS.node1, "ptx_resolveVerifier", [bankA.lookup, "ecdsa:secp256k1", "eth_address"]),
+    bankB: await rpc(URLS.node2, "ptx_resolveVerifier", [bankB.lookup, "ecdsa:secp256k1", "eth_address"]),
   };
-  log("Alamat Bank A:", JSON.stringify(addr.bankA), "| Bank B:", JSON.stringify(addr.bankB));
+  log("Bank A key:", JSON.stringify(addr.bankA), "| Bank B:", JSON.stringify(addr.bankB));
 
   const raw = { nodes: {} };
-  log("\n--- Yang bisa dibaca tiap node tentang transfer ini");
+  log("\n--- What each node can read about this transfer");
   for (const [name, url] of Object.entries(URLS)) {
     const receipt = await rpc(url, "ptx_getTransactionReceiptFull", [pay.id]);
     const domain = await rpc(url, "ptx_getDomainReceipt", ["noto", pay.id]);
@@ -66,27 +65,27 @@ async function main() {
     raw.nodes[name] = { receipt, domain, states };
     const count = states.reduce((n, s) => n + (Array.isArray(s.found) ? s.found.length : 0), 0);
     const errors = states.filter((s) => s.found?.error).map((s) => s.found.error);
-    log(`${name}: receipt=${receipt && !receipt.error ? "ada" : "tidak ada"}, domainReceipt=${domain && !domain.error ? "ada" : "tidak ada"}, jumlahState=${count}, nilaiTransferTerbaca=${hasAmount(raw.nodes[name], PAY) ? "YA" : "tidak"}`);
-    if (errors.length) log(`  error query state di ${name}:`, errors[0]);
+    log(`${name}: receipt=${receipt && !receipt.error ? "yes" : "no"}, domainReceipt=${domain && !domain.error ? "yes" : "no"}, stateCount=${count}, amountReadable=${hasAmount(raw.nodes[name], PAY) ? "YES" : "no"}`);
+    if (errors.length) log(`  state query error on ${name}:`, errors[0]);
   }
 
-  log("\n--- Yang tercatat di chain Besu");
+  log("\n--- What the Besu chain records");
   const tx = await rpc(BESU, "eth_getTransactionByHash", [pay.transactionHash]);
   const rc = await rpc(BESU, "eth_getTransactionReceipt", [pay.transactionHash]);
   raw.besu = { tx, rc };
   const chain = { input: tx?.input, logs: rc?.logs };
   log("from:", tx?.from, "| to:", tx?.to);
-  log("panjang input (byte):", String((tx?.input?.length - 2) / 2), "| jumlah log:", String(rc?.logs?.length));
-  log("nilai transfer ada di input/log:", hasAmount(chain, PAY) ? "YA" : "tidak");
+  log("input length (bytes):", String((tx?.input?.length - 2) / 2), "| log count:", String(rc?.logs?.length));
+  log("amount found in input/logs:", hasAmount(chain, PAY) ? "YES" : "no");
   for (const k of ["bankA", "bankB"]) {
     const a = typeof addr[k] === "string" ? addr[k].slice(2) : null;
-    log(`alamat ${k} ada di from/to/input/log:`, a ? (has({ chain, f: tx?.from, t: tx?.to }, a) ? "YA" : "tidak") : "tidak bisa dicek");
+    log(`${k} key or address found in from/to/input/logs:`, a ? (has({ chain, f: tx?.from, t: tx?.to }, a) ? "YES" : "no") : "could not check");
   }
 
-  fs.mkdirSync("hasil", { recursive: true });
-  fs.writeFileSync("hasil/uji2-mentah.json", JSON.stringify(raw, null, 2));
+  fs.mkdirSync("out", { recursive: true });
+  fs.writeFileSync("out/noto-notary-is-sender.raw.json", JSON.stringify(raw, null, 2));
 }
 
 main()
-  .catch((e) => log("GAGAL:", e.message, JSON.stringify(e.response?.data ?? "")))
-  .finally(() => { fs.mkdirSync("hasil", { recursive: true }); fs.writeFileSync("hasil/uji2.txt", out.join("\n") + "\n"); process.exit(0); });
+  .catch((e) => log("FAILED:", e.message, JSON.stringify(e.response?.data ?? "")))
+  .finally(() => { fs.mkdirSync("out", { recursive: true }); fs.writeFileSync("out/noto-notary-is-sender.txt", out.join("\n") + "\n"); process.exit(0); });
