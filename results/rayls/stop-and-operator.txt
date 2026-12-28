@@ -1,0 +1,148 @@
+Time (UTC): 2026-12-28T13:03:29Z
+blocks: 11670 11628 11699 8883 -> 11670 11628 11699 8903
+== chains stalled: reinstalling
+Rayls CLI v2.1.0
+== apply moderator workaround for governance services (CLI PR #7)
+ALTER ROLE
+SERVICE               STATUS
+governance-api        Up About a minute
+governance-flagger    Up About a minute
+governance-listener   Up About a minute
+chain ids: -e PRIVACY_NODE_A_CHAIN_ID=12345 -e PRIVACY_NODE_B_CHAIN_ID=12346 -e PRIVACY_NODE_C_CHAIN_ID=12347 
+== token S1322
+### tokens:enygma:deploy --pn A --name S1322 --symbol S1322
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           1.09s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    1.13s
+
+Deploying ProductionEnygmaToken token on A...
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25hToken Deployed At Address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+Stored TOKEN_S1322_ADDRESS=0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057 in /parfin/rayls-privacy-contracts/.env
+Next step — register the token:
+npx hardhat tokens:register --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+### tokens:register --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.35s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.38s
+
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h i [13:22:29] ✅ Token successfully registered on TokenRegistry!
+ i [13:22:29] 📄 Transaction Hash: 0xe9da70f0a580f75d323428c2e1932c550fcdb5d0b967d0e3b3928b1104982df2
+ i [13:22:29] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [13:22:29] 📛 Token Name: S1322
+ i [13:22:29] 🔤 Token Symbol: S1322
+ i [13:22:29] 📊 Token Standard: enygma (4)
+ i [13:22:29] ✅ Token Exists: true
+### tokens:approve-last-pn --pn A
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h i [13:22:52] ✅ Last token successfully approved (set to AUTHORIZED)!
+ i [13:22:52] 📄 Transaction Hash: 0xae8c89201b5fcb861992aa22acc302bbd4c3c4ca66a9eb1cc5a0f87470dfbcfc
+ i [13:22:52] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [13:22:52] 📛 Token Name: S1322 (S1322)
+ i [13:22:52] 📊 Status Change: WAITING_APPROVAL → AUTHORIZED
+ i [13:22:52] 🔢 Token Index: 0 (last of 1 tokens)
+ i [13:22:52] 
+ i [13:22:52] 🚀 Token is now AUTHORIZED on the Privacy Node.
+ i [13:22:52] ℹ️  Nothing is cross-chain yet — no hub or public-chain action is triggered automatically.
+ i [13:22:52] 📋 Next, depending on the use case (the two paths are independent — pick either or both):
+ i [13:22:52]    • Private cross-chain (PN <-> PNH): `submitTokenToHub`, then the PNH operator approves via `tokens:approve-hub`.
+ i [13:22:52]      $ npx hardhat submitTokenToHub --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [13:22:52]    • Public-chain bridging: `submitTokenToPublicChain`, then the relayer deploys on the public chain.
+ i [13:22:52]      $ npx hardhat submitTokenToPublicChain --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+### submitTokenToHub --pn A --token-address 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [13:24:00] 🏪 Private Address: 0xaB7B4c595d3cE8C85e16DA86630f2fc223B05057
+ i [13:24:00] 📛 Token Name: S1322 (S1322)
+ i [13:24:00] 📊 hubStatus is now WAITING_APPROVAL (1)
+ i [13:24:00] 
+ i [13:24:00] 📋 Next steps (hub path):
+ i [13:24:00] 
+ i [13:24:00] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
+ i [13:24:00]      npx hardhat tokens:check-resource-id --symbol S1322
+ i [13:24:00]    Add the printed TOKEN_S1322_RESOURCE_ID=0x... line to your .env.
+ i [13:24:00] 
+ i [13:24:00] 2) The PNH operator approves the token on the Private Hub:
+ i [13:24:00]      npx hardhat tokens:approve-hub --symbol S1322
+ i [13:24:00] 
+ i [13:24:00] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.
+### tokens:approve-last-hub
+Trying to approve token with symbol: S1322 and name: S1322 and resourceId: 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+The token "S1322" (S1322) got approved!
+### tokens:enygma:mint --pn A --symbol S1322 --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --amount 1000003
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/Minted 1000003 (1000003000000000000000000 base units) of token S1322 to address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+[1G[?25h
+resourceId: 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+== A. payment before freeze (111111)
+### tokens:enygma:send-cross --symbol S1322 --pnorigin A --pndest B --to 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 --amount 111111
+Fetching token...
+Transaction details:
+  pnorigin: A
+  destinations: [ '0x70997970C51812dc3A010C7d01b50e0d17dc79C8' ]
+  amounts: [ 111111000000000000000000n ]
+  chainIds: [ 12346 ]
+  callables: [ [] ]
+Checking balance...
+Signer address: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Signer balance: 1000003.0
+Sending transaction...
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|Transaction successful!
+Hash: 0xfa005f3a02b85e1c401065aad0c1248cd7db317884a9b803f43d7064dc89341b
+[1G[?25h
+Bank B balance: 111111.0
+Bank A [?25l[1G[?25hbalance: 888892.0
+== B. operator freezes the token for Bank A, then Bank A pays 222222
+### freeze-token --participants 12345 --resource-id 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+Token 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563 frozen successfully for participants 12345
+### tokens:enygma:send-cross --symbol S1322 --pnorigin A --pndest B --to 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 --amount 222222
+Setting up signer...
+Fetching token...
+Transaction details:
+  pnorigin: A
+  destinations: [ '0x70997970C51812dc3A010C7d01b50e0d17dc79C8' ]
+  amounts: [ 222222000000000000000000n ]
+  chainIds: [ 12346 ]
+  callables: [ [] ]
+Checking balance...
+Signer address: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Signer balance: 888892.0
+Sending transaction...
+[?25lError: execution reverted (unknown custom error) (action="estimateGas", data="0xdc2ffb0f000000000000000000000000ab7b4c595d3ce8c85e16da86630f2fc223b0505700000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000004", reason=null
+[1G[?25h
+Bank B balance: 111111.0
+Bank A [?25l[1G[?25hbalance: 888892.0
+== C. operator unfreezes, then Bank A pays 333333
+### unfreeze-token --participants 12345 --resource-id 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+Token 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563 unfrozen for participants 12345
+### tokens:enygma:send-cross --symbol S1322 --pnorigin A --pndest B --to 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 --amount 333333
+Fetching token...
+Transaction details:
+  pnorigin: A
+  destinations: [ '0x70997970C51812dc3A010C7d01b50e0d17dc79C8' ]
+  amounts: [ 333333000000000000000000n ]
+  chainIds: [ 12346 ]
+  callables: [ [] ]
+Checking balance...
+Signer address: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Signer balance: 888892.0
+Sending transaction...
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|Transaction successful!
+Hash: 0x8d95e21b0925d51169da56602e5af5f6ea575fb892730c1107b4a4a0d4887b65
+[1G[?25h
+Bank B balance: 444444.0
+Bank A [?25l[1G[?25hbalance: 555559.0
+== D. operator view: rows in the governance database containing each value
+dump lines: 7263
+value 111111:
+  public.transactions: 1 rows
+value 222222:
+  not found
+value 333333:
+  public.transactions: 1 rows
+value 70997970C51812dc3A010C7d01b50e0d17dc79C8:
+  public.transactions: 2 rows
+Finished (UTC): 2026-12-28T13:39:28Z
