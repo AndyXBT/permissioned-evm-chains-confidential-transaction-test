@@ -38,6 +38,7 @@ T=$(docker exec -w $W $C sh -c "grep ^TOKEN_${SYM}_ADDRESS= .env | tail -1 | cut
 [ -z "$T" ] && { say "BERHENTI: token tidak ter-deploy"; finish; }
 run tokens:register --pn A --token-address $T; sleep 15
 run tokens:approve-last-pn --pn A; sleep 60
+run submitTokenToHub --pn A --token-address $T; sleep 90
 run tokens:approve-last-hub; sleep 60
 run tokens:enygma:mint --pn A --symbol $SYM --to $SA --amount 1000003; sleep 30
 grep -q "Minted 1000003" "$OUT" || { say "BERHENTI: mint gagal, pembayaran tidak diuji"; finish; }

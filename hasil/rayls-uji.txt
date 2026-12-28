@@ -1,43 +1,43 @@
-Waktu (UTC): 2026-12-28T01:42:23Z
+Waktu (UTC): 2026-12-28T01:49:39Z
 == 1/4 cek stack yang ada
-awal  {"A":2300,"B":2294,"C":2311,"HUB":1327}
-20 dtk {"A":2333,"B":2333,"C":2347,"HUB":1348}
+awal  {"A":3048,"B":3056,"C":3072,"HUB":1763}
+20 dtk {"A":3082,"B":3092,"C":3108,"HUB":1784}
 Rayls CLI v2.1.0
 chain id: -e PRIVACY_NODE_A_CHAIN_ID=12345 -e PRIVACY_NODE_B_CHAIN_ID=12346 -e PRIVACY_NODE_C_CHAIN_ID=12347 
 == 3/4 token dan pembayaran
 pengirim=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 penerima=0x70997970C51812dc3A010C7d01b50e0d17dc79C8
-### tokens:enygma:deploy --pn A --name U0142 --symbol U0142
+### tokens:enygma:deploy --pn A --name U0150 --symbol U0150
 🔨 Running forge build...
 
 ⏱️  Compilation Timing Summary:
-   1. Forge build:           0.80s (no changes)
+   1. Forge build:           0.45s (no changes)
    2. Artifact conversion:   skipped (cached)
    3. TypeChain generation:  skipped (cached)
    ────────────────────────────────────
-   Total:                    0.84s
+   Total:                    0.48s
 
 Deploying ProductionEnygmaToken token on A...
-[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25hToken Deployed At Address 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
-Stored TOKEN_U0142_ADDRESS=0x045857BDEAE7C1c7252d611eB24eB55564198b4C in /parfin/rayls-privacy-contracts/.env
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25hToken Deployed At Address 0x821f3361D454cc98b7555221A06Be563a7E2E0A6
+Stored TOKEN_U0150_ADDRESS=0x821f3361D454cc98b7555221A06Be563a7E2E0A6 in /parfin/rayls-privacy-contracts/.env
 Next step — register the token:
-npx hardhat tokens:register --pn A --token-address 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
-### tokens:register --pn A --token-address 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
+npx hardhat tokens:register --pn A --token-address 0x821f3361D454cc98b7555221A06Be563a7E2E0A6
+### tokens:register --pn A --token-address 0x821f3361D454cc98b7555221A06Be563a7E2E0A6
 🔨 Running forge build...
 
 ⏱️  Compilation Timing Summary:
-   1. Forge build:           0.35s (no changes)
+   1. Forge build:           0.36s (no changes)
    2. Artifact conversion:   skipped (cached)
    3. TypeChain generation:  skipped (cached)
    ────────────────────────────────────
-   Total:                    0.38s
+   Total:                    0.40s
 
-[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25h i [01:43:00] ✅ Token successfully registered on TokenRegistry!
- i [01:43:00] 📄 Transaction Hash: 0xf2e6bfc0c98613ab7627b3c0ce873093f7e5b098e6ac58c854281b3f4f76c0d6
- i [01:43:00] 🏪 Private Address: 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
- i [01:43:00] 📛 Token Name: U0142
- i [01:43:00] 🔤 Token Symbol: U0142
- i [01:43:00] 📊 Token Standard: enygma (4)
- i [01:43:00] ✅ Token Exists: true
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25h i [01:50:16] ✅ Token successfully registered on TokenRegistry!
+ i [01:50:16] 📄 Transaction Hash: 0xd8cb3e6d7bd72e58ac1db60ab846547a2ead9a22b3fffbf8db0aa03ec289ed1b
+ i [01:50:16] 🏪 Private Address: 0x821f3361D454cc98b7555221A06Be563a7E2E0A6
+ i [01:50:16] 📛 Token Name: U0150
+ i [01:50:16] 🔤 Token Symbol: U0150
+ i [01:50:16] 📊 Token Standard: enygma (4)
+ i [01:50:16] ✅ Token Exists: true
 ### tokens:approve-last-pn --pn A
 🔨 Running forge build...
 
@@ -48,34 +48,54 @@ npx hardhat tokens:register --pn A --token-address 0x045857BDEAE7C1c7252d611eB24
    ────────────────────────────────────
    Total:                    0.42s
 
-[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25h i [01:43:24] ✅ Last token successfully approved (set to AUTHORIZED)!
- i [01:43:24] 📄 Transaction Hash: 0x1a8eb43c1243ff65e3e27bdf33bfab4063c55a1120036c884a1b841f44715199
- i [01:43:24] 🏪 Private Address: 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
- i [01:43:24] 📛 Token Name: U0142 (U0142)
- i [01:43:24] 📊 Status Change: WAITING_APPROVAL → AUTHORIZED
- i [01:43:24] 🔢 Token Index: 1 (last of 2 tokens)
- i [01:43:24] 
- i [01:43:24] 🚀 Token is now AUTHORIZED on the Privacy Node.
- i [01:43:24] ℹ️  Nothing is cross-chain yet — no hub or public-chain action is triggered automatically.
- i [01:43:24] 📋 Next, depending on the use case (the two paths are independent — pick either or both):
- i [01:43:24]    • Private cross-chain (PN <-> PNH): `submitTokenToHub`, then the PNH operator approves via `tokens:approve-hub`.
- i [01:43:24]      $ npx hardhat submitTokenToHub --pn A --token-address 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
- i [01:43:24]    • Public-chain bridging: `submitTokenToPublicChain`, then the relayer deploys on the public chain.
- i [01:43:24]      $ npx hardhat submitTokenToPublicChain --pn A --token-address 0x045857BDEAE7C1c7252d611eB24eB55564198b4C
-### tokens:approve-last-hub
-An unexpected error occurred:
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h i [01:50:39] ✅ Last token successfully approved (set to AUTHORIZED)!
+ i [01:50:39] 📄 Transaction Hash: 0x931ded65a7bf4898776ac9eb07a4d22e19a34c5813f1fd698ba1b2b237da56fb
+ i [01:50:39] 🏪 Private Address: 0x821f3361D454cc98b7555221A06Be563a7E2E0A6
+ i [01:50:39] 📛 Token Name: U0150 (U0150)
+ i [01:50:39] 📊 Status Change: WAITING_APPROVAL → AUTHORIZED
+ i [01:50:39] 🔢 Token Index: 2 (last of 3 tokens)
+ i [01:50:39] 
+ i [01:50:39] 🚀 Token is now AUTHORIZED on the Privacy Node.
+ i [01:50:39] ℹ️  Nothing is cross-chain yet — no hub or public-chain action is triggered automatically.
+ i [01:50:39] 📋 Next, depending on the use case (the two paths are independent — pick either or both):
+ i [01:50:39]    • Private cross-chain (PN <-> PNH): `submitTokenToHub`, then the PNH operator approves via `tokens:approve-hub`.
+ i [01:50:39]      $ npx hardhat submitTokenToHub --pn A --token-address 0x821f3361D454cc98b7555221A06Be563a7E2E0A6
+ i [01:50:39]    • Public-chain bridging: `submitTokenToPublicChain`, then the relayer deploys on the public chain.
+ i [01:50:39]      $ npx hardhat submitTokenToPublicChain --pn A --token-address 0x821f3361D454cc98b7555221A06Be563a7E2E0A6
+### submitTokenToHub --pn A --token-address 0x821f3361D454cc98b7555221A06Be563a7E2E0A6
+🔨 Running forge build...
 
-TypeError: Cannot read properties of undefined (reading 'symbol')
-    at SimpleTaskDefinition.approveLastHubToken [as action] (/parfin/rayls-privacy-contracts/hardhat/tasks/tokens/approveLastToken.ts:39:65)
-    at processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
-    at async Environment.run (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14)
-    at async main (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/cli/cli.ts:325:7)
-### tokens:enygma:mint --pn A --symbol U0142 --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --amount 1000003
-[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/Minted 1000003 (1000003000000000000000000 base units) of token U0142 to address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.41s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.45s
+
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h i [01:51:47] ✅ Token submitted to the Private Hub!
+ i [01:51:47] 📄 Transaction Hash: 0xaef1efacf917d3cc16c47f181a62dafc26cb792c10d908144fc6196173d7d4f3
+ i [01:51:47] 🏪 Private Address: 0x821f3361D454cc98b7555221A06Be563a7E2E0A6
+ i [01:51:47] 📛 Token Name: U0150 (U0150)
+ i [01:51:47] 📊 hubStatus is now WAITING_APPROVAL (1)
+ i [01:51:47] 
+ i [01:51:47] 📋 Next steps (hub path):
+ i [01:51:47] 
+ i [01:51:47] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
+ i [01:51:47]      npx hardhat tokens:check-resource-id --symbol U0150
+ i [01:51:47]    Add the printed TOKEN_U0150_RESOURCE_ID=0x... line to your .env.
+ i [01:51:47] 
+ i [01:51:47] 2) The PNH operator approves the token on the Private Hub:
+ i [01:51:47]      npx hardhat tokens:approve-hub --symbol U0150
+ i [01:51:47] 
+ i [01:51:47] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.
+### tokens:approve-last-hub
+Trying to approve token with symbol: U0150 and name: U0150 and resourceId: 0x290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563
+The token "U0150" (U0150) got approved!
+### tokens:enygma:mint --pn A --symbol U0150 --to 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 --amount 1000003
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/Minted 1000003 (1000003000000000000000000 base units) of token U0150 to address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
 [1G[?25h
-blok sebelum kirim: {"A":2667,"B":2683,"C":2695,"HUB":1548}
-### tokens:enygma:send-cross --symbol U0142 --pnorigin A --pndest B --to 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 --amount 424217
+blok sebelum kirim: {"A":3614,"B":3624,"C":3631,"HUB":2087}
+### tokens:enygma:send-cross --symbol U0150 --pnorigin A --pndest B --to 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 --amount 424217
 Setting up signer...
 Fetching token...
 Transaction details:
@@ -88,6 +108,35 @@ Checking balance...
 Signer address: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
 Signer balance: 1000003.0
 Sending transaction...
-[?25lError: execution reverted (unknown custom error) (action="estimateGas", data="0x970ad4f7", reason=null, transaction={ "data": "0x8a3c70f0000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000140000000000000000000000000000000000000000000000000000000000000000100000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c800000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000059d4d982ae019cc400000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000303a000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000000", "from": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "to": "0x045857BDEAE7C1c7252d611eB24eB55564198b4C" }, invocation=null, revert=null, code=CALL_EXCEPTION, version=6.17.0)
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|Transaction successful!
+Hash: 0x42f08214b5ae9b88c1ad8a940f8730db6d7727f4caaf88a0b3448dfdadda74bb
 [1G[?25h
-BERHENTI: kirim gagal, pencarian tidak dijalankan
+### tokens:enygma:get-balance --symbol U0150 --pn B --address 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+Getting infos... 🔎
+[?25l
+An unexpected error occurred:
+Error: could not decode result data (value="0x", info={ "method": "decimals", "signature": "decimals()" }, code=BAD_DATA, version=6.17.0)
+    at makeError (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:698:21)
+    at assert (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/utils/errors.ts:719:25)
+    at Interface.decodeFunctionResult (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/abi/interface.ts:916:15)
+    at staticCallResult (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:346:35)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async staticCall (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:303:24)
+    at async Proxy.decimals (/parfin/rayls-privacy-contracts/node_modules/ethers/src.ts/contract/contract.ts:351:41)
+    at async SimpleTaskDefinition.action (/parfin/rayls-privacy-contracts/hardhat/tasks/tokens/enygma/getEnygmaBalance.ts:23:26)
+    at async Environment._runTaskDefinition (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:351:14)
+    at async Environment.run (/parfin/rayls-privacy-contracts/node_modules/hardhat/src/internal/core/runtime-environment.ts:184:14) {
+  code: 'BAD_DATA',
+  value: '0x',
+  info: { method: 'decimals', signature: 'decimals()' },
+  shortMessage: 'could not decode result data'
+}
+### tokens:enygma:get-balance --symbol U0150 --pn A --address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Getting infos... 🔎
+[?25l[1G[?25hbalance: 575786.0
+== 4/4 cari nilai dan alamat di tiap chain (sejak sebelum kirim)
+chain HUB: blok 2088-2251, 27 transaksi | nilai 424217=tidak, alamat penerima=tidak, alamat pengirim=ADA
+chain C: blok 3632-3930, 0 transaksi | nilai 424217=tidak, alamat penerima=tidak, alamat pengirim=tidak
+chain B: blok 3625-3904, 1 transaksi | nilai 424217=ADA, alamat penerima=ADA, alamat pengirim=ADA
+chain A: blok 3615-3905, 1 transaksi | nilai 424217=ADA, alamat penerima=ADA, alamat pengirim=ADA
+Selesai (UTC): 2026-12-28T01:57:48Z
