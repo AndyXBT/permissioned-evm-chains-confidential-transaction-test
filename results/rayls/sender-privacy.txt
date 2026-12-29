@@ -1,0 +1,100 @@
+Time (UTC): 2026-12-29T02:31:43Z
+blocks: 8886 8934 8917 5138 -> 8920 8969 8952 5158
+Rayls CLI v2.1.0
+chain ids: -e PRIVACY_NODE_A_CHAIN_ID=12345 -e PRIVACY_NODE_B_CHAIN_ID=12346 -e PRIVACY_NODE_C_CHAIN_ID=12347 
+system account=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+customer (sender)=0x4fea193b81e5Ec123ee3CD189bdd6Ac3B410486e
+receiver=0x1C0a4d372da942DDE927213041DC2a5BE7f8a69D
+== token P0232
+### tokens:enygma:deploy --pn A --name P0232 --symbol P0232
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           6.48s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    6.53s
+
+Deploying ProductionEnygmaToken token on A...
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25hToken Deployed At Address 0x1780bCf4103D3F501463AD3414c7f4b654bb7aFd
+Stored TOKEN_P0232_ADDRESS=0x1780bCf4103D3F501463AD3414c7f4b654bb7aFd in /parfin/rayls-privacy-contracts/.env
+Next step — register the token:
+npx hardhat tokens:register --pn A --token-address 0x1780bCf4103D3F501463AD3414c7f4b654bb7aFd
+### tokens:register --pn A --token-address 0x1780bCf4103D3F501463AD3414c7f4b654bb7aFd
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.35s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.38s
+
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h i [02:33:32] ✅ Token successfully registered on TokenRegistry!
+ i [02:33:32] 📄 Transaction Hash: 0xf35ff9b4ec7c4efb48d560f4d91b3c4fecb70dc6f32f95c5f97de86a8b374598
+ i [02:33:32] 🏪 Private Address: 0x1780bCf4103D3F501463AD3414c7f4b654bb7aFd
+ i [02:33:32] 📛 Token Name: P0232
+ i [02:33:32] 🔤 Token Symbol: P0232
+ i [02:33:32] 📊 Token Standard: enygma (4)
+ i [02:33:32] ✅ Token Exists: true
+### tokens:approve-last-pn --pn A
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G[?25h i [02:33:54] ✅ Last token successfully approved (set to AUTHORIZED)!
+ i [02:33:54] 📄 Transaction Hash: 0x982fd09e87bc8c1b0baab1e0020509339e855390997e76320cccfcd6ac430536
+ i [02:33:54] 🏪 Private Address: 0x1780bCf4103D3F501463AD3414c7f4b654bb7aFd
+ i [02:33:54] 📛 Token Name: P0232 (P0232)
+ i [02:33:54] 📊 Status Change: WAITING_APPROVAL → AUTHORIZED
+ i [02:33:54] 🔢 Token Index: 1 (last of 2 tokens)
+ i [02:33:54] 
+ i [02:33:54] 🚀 Token is now AUTHORIZED on the Privacy Node.
+ i [02:33:54] ℹ️  Nothing is cross-chain yet — no hub or public-chain action is triggered automatically.
+ i [02:33:54] 📋 Next, depending on the use case (the two paths are independent — pick either or both):
+ i [02:33:54]    • Private cross-chain (PN <-> PNH): `submitTokenToHub`, then the PNH operator approves via `tokens:approve-hub`.
+ i [02:33:54]      $ npx hardhat submitTokenToHub --pn A --token-address 0x1780bCf4103D3F501463AD3414c7f4b654bb7aFd
+ i [02:33:54]    • Public-chain bridging: `submitTokenToPublicChain`, then the relayer deploys on the public chain.
+ i [02:33:54]      $ npx hardhat submitTokenToPublicChain --pn A --token-address 0x1780bCf4103D3F501463AD3414c7f4b654bb7aFd
+### submitTokenToHub --pn A --token-address 0x1780bCf4103D3F501463AD3414c7f4b654bb7aFd
+ i [02:35:02] 🏪 Private Address: 0x1780bCf4103D3F501463AD3414c7f4b654bb7aFd
+ i [02:35:02] 📛 Token Name: P0232 (P0232)
+ i [02:35:02] 📊 hubStatus is now WAITING_APPROVAL (1)
+ i [02:35:02] 
+ i [02:35:02] 📋 Next steps (hub path):
+ i [02:35:02] 
+ i [02:35:02] 1) Once the relayer has registered the token on the Private Hub, fetch its resourceId from the hub:
+ i [02:35:02]      npx hardhat tokens:check-resource-id --symbol P0232
+ i [02:35:02]    Add the printed TOKEN_P0232_RESOURCE_ID=0x... line to your .env.
+ i [02:35:02] 
+ i [02:35:02] 2) The PNH operator approves the token on the Private Hub:
+ i [02:35:02]      npx hardhat tokens:approve-hub --symbol P0232
+ i [02:35:02] 
+ i [02:35:02] Once approved, the PNH callback sets hubStatus = AUTHORIZED (2) and private cross-chain operations are enabled.
+### tokens:approve-last-hub
+Trying to approve token with symbol: P0232 and name: P0232 and resourceId: 0xb10e2d527612073b26eecdfd717e6a320cf44b4afac2b0732d9fcbe2b7fa0cf6
+The token "P0232" (P0232) got approved!
+### tokens:enygma:mint --pn A --symbol P0232 --to 0x4fea193b81e5Ec123ee3CD189bdd6Ac3B410486e --amount 1000003
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-Minted 1000003 (1000003000000000000000000 base units) of token P0232 to address 0x4fea193b81e5Ec123ee3CD189bdd6Ac3B410486e
+[1G[?25h
+blocks before sending (A B C HUB): 9514 9562 9542 5500
+== customer pays 737373
+### tokens:enygma:send-cross --symbol P0232 --pnorigin A --pndest B --to 0x1C0a4d372da942DDE927213041DC2a5BE7f8a69D --amount 737373
+Fetching token...
+Transaction details:
+  pnorigin: A
+  destinations: [ '0x1C0a4d372da942DDE927213041DC2a5BE7f8a69D' ]
+  amounts: [ 737373000000000000000000n ]
+  chainIds: [ 12346 ]
+  callables: [ [] ]
+Checking balance...
+Signer address: 0x4fea193b81e5Ec123ee3CD189bdd6Ac3B410486e
+Signer balance: 1000003.0
+Sending transaction...
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|Transaction successful!
+Hash: 0xa03b3fdab2419b9bf155aa31514b6dbac494effc68a50316df31f22bc4be5088
+[1G[?25h
+Bank B balance: 737373.0
+== search
+chain HUB: blocks 5501-5658, 27 transactions | customer address=not found, receiver address=not found, amount 737373=not found
+chain C: blocks 9543-9822, 0 transactions | customer address=not found, receiver address=not found, amount 737373=not found
+chain A: blocks 9515-9789, 1 transactions | customer address=FOUND, receiver address=FOUND, amount 737373=FOUND
+chain B: blocks 9563-9837, 1 transactions | customer address=FOUND, receiver address=FOUND, amount 737373=FOUND
+-- whole Hub history, including token setup and mint
+chain HUB: blocks 0-5659, 1101 transactions | customer address=not found, receiver address=not found, amount 737373=not found
+Finished (UTC): 2026-12-29T02:41:34Z
