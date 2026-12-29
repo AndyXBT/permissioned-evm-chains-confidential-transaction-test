@@ -1,0 +1,15 @@
+Time (UTC): 2026-12-29T02:13:53.935Z
+
+== Noto (node1 is the notary)
+payment with all nodes up: succeeded
+node1 stopped. running pods: besu-node1-0, besu-node2-0, besu-node3-0, paladin-node2-0, paladin-node3-0
+payment with node1 stopped: no receipt after 120 s
+node1 started again
+same payment after restart: succeeded
+
+== Zeto_AnonNullifier (node1 is the issuer)
+payment with all nodes up: succeeded
+node1 stopped. running pods: besu-node1-0, besu-node2-0, besu-node3-0, paladin-node2-0, paladin-node3-0
+payment with node1 stopped: succeeded
+node1 started again
+Finished (UTC): 2026-12-29T02:18:38.263Z
